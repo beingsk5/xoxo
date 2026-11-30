@@ -3,8 +3,6 @@
 https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-name="Zee One German (720p)" group-title="Entertainment",Zee One German (720p)
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-name="God Stands Kids Club TV Urdu" group-title="Kids",God Stands Kids Club TV Urdu
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
 #EXTINF:-1 tvg-name="Hungama Kids 6" group-title="Kids",Hungama Kids 6
 http://xtv.ooo:8080/live/927382370/837382809/150480.m3u8
 #EXTINF:-1 tvg-name="Bollywood HD Russia (576p)" group-title="Movies",Bollywood HD Russia (576p)
@@ -39,8 +37,6 @@ https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 https://ssai.vgcdn.net/v1/master/tv9yupptv/tv9telugu/main.m3u8?hdnts=st=1795881071~exp=1795902671~acl=!*/v1/master/tv9yupptv/tv9telugu/*!/payload/yupptvott_5_-1_d732a340-5a8a-46ea-900e-9636c59b60b6_IN_20.99.246.102_yupptv_1_channel_1317_-1/*~data=yupptvott_5_-1_d732a340-5a8a-46ea-900e-9636c59b60b6_IN_20.99.246.102_yupptv_1_channel_1317_-1~hmac=59b76d10e74bead078d3cedf829c4e34115ef9d5b9c7d59f64a5916d79fec545&ads.content_custom_3_param=yuppfastindia&ads.ip=20.99.246.102&did=d732a340-5a8a-46ea-900e-9636c59b60b6&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.content_custom_1_param=FAST&ads.channel=1317&ads.channel_name=TV9News&ads.language=TEL&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="tv9 Telemaremma (576p)" group-title="News",tv9 Telemaremma (576p)
 https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
-#EXTINF:-1 tvg-name="News7 Tamil" group-title="News",News7 Tamil
-https://yuppnimresmum.akamaized.net/240122/news7dev/playlist.m3u8?hdnts=st=1795881080~exp=1795902680~acl=!*/240122/news7dev/*!/payload/yupptvott_5_-1_d732a340-5a8a-46ea-900e-9636c59b60b6_IN_20.99.246.102_yupptv_1_channel_2248_-1/*~data=yupptvott_5_-1_d732a340-5a8a-46ea-900e-9636c59b60b6_IN_20.99.246.102_yupptv_1_channel_2248_-1~hmac=0eb3f8e540ed464f76b9288e4e805facd35f83ca584aad7a883032d8a3061aa1&ads.content_custom_3_param=yuppfastindia&ads.ip=20.99.246.102&did=d732a340-5a8a-46ea-900e-9636c59b60b6&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.content_custom_1_param=FAST&ads.channel=2248&ads.channel_name=News7Tamil&ads.language=TAM&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="amg01106" group-title="Other",amg01106
 https://amg01106-tv9-amg01106c7-xiaomi-in-1186.playouts.now.amagi.tv/playlist/amg01106-tv9fast-tv9gujarathi-xiaomiin/playlist.m3u8
 #EXTINF:-1 tvg-name="BOLLYWOOD 4U" group-title="Other",BOLLYWOOD 4U
@@ -63,6 +59,8 @@ http://cdn.samtv.ca/ptv24/index.m3u8
 http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein TV 4 Urdu" group-title="Other",Imam Hussein TV 4 Urdu
 https://live.imamhossaintv.com/live/ih4.m3u8
+#EXTINF:-1 tvg-name="nmxlive" group-title="Other",nmxlive
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-name="Omroep Zeeland (1080p)" group-title="Other",Omroep Zeeland (1080p)
 https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 #EXTINF:-1 tvg-name="Sony KAL Hindi (1080p)" group-title="Other",Sony KAL Hindi (1080p)
@@ -117,6 +115,8 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
 https://moviethls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Hegyvidék TV (Buda TV)" group-title="Other",Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
+#EXTINF:-1 tvg-name="Peace TV Urdu" group-title="Other",Peace TV Urdu
+https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
 #EXTINF:-1 tvg-name="seq 32510571" group-title="Other",seq 32510571
 https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8
 #EXTINF:-1 tvg-name="seq 42587808" group-title="Other",seq 42587808
