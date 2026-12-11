@@ -54,7 +54,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 123live.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,1080i
 123tv.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 123TV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
-12tv.es,SD,SD,,TRUE,s/ES-VC,Europe/Madrid,spa,576i
+12tvAlicante.es,SD,SD,,TRUE,s/ES-VC,Europe/Madrid,spa,576i
 12TVParma.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 12VisionEncarnacion.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 13C.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
@@ -144,7 +144,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 24Horas.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 24Horas.es,HEVC,HEVC,,FALSE,c/ES;c/AD;r/AMER;r/ASIA;r/EUR;r/AFR;r/OCE,Europe/Madrid,spa,1080p
 24Horas.es,SD,SD,,TRUE,c/ES;c/AD;r/AMER;r/ASIA;r/EUR;r/AFR;r/OCE,Europe/Madrid,spa,576i
-24HorasCanarias.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+24HorasCanarias.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 24HorasCatalunya.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat;spa,576i
 24HourFreeMovies.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 24HrsTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
@@ -167,7 +167,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 25region.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 25TV.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
 284Media.vg,SD,SD,,TRUE,c/VG,America/Tortola,eng,576i
-28kanala.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eus,576i
+28KanalaTolosa.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eus,576i
 2900Happiness.se,DK,DK,,TRUE,c/DK,Europe/Copenhagen,eng;dan,720p
 2ATV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 2EFTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
@@ -619,7 +619,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 7TV.es,Jerez,Jerez,,FALSE,s/ES-AN,Europe/Madrid,spa,576i
 7TV.es,Malaga,Malaga,,FALSE,s/ES-AN,Europe/Madrid,spa,576i
 7TV.es,Sevilla,Sevilla,,FALSE,s/ES-AN,Europe/Madrid,spa,576i
-7TV.es,Sierra,Sierra,,FALSE,s/ES-AN,Asia/Manila,spa,576i
+7TV.es,Sierra,Sierra,,FALSE,s/ES-AN,Europe/Madrid,spa,576i
 7TV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 7TV.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron;rus,576i
 7tv.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
@@ -686,7 +686,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 9HD.au,Melbourne,Melbourne,,FALSE,s/AU-VIC,Australia/Melbourne,eng,576i
 9HD.au,Perth,Perth,,FALSE,s/AU-WA,Australia/Perth,eng,576i
 9HD.au,Sydney,Sydney,,TRUE,s/AU-NSW,Australia/Sydney,eng,576i
-9laLomaTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+9laLomaTV.es,SD,SD,,TRUE,s/ES-J,Europe/Madrid,spa,576i
 9Life.au,Adelaide,Adelaide,,FALSE,s/AU-SA,Australia/Adelaide,eng,576i
 9Life.au,Brisbane,Brisbane,,FALSE,s/AU-QLD,Australia/Brisbane,eng,576i
 9Life.au,Hobart,Hobart,,FALSE,s/AU-TAS,Australia/Hobart,eng,576i
@@ -1519,7 +1519,7 @@ AFOMedia.cm,SD,SD,,TRUE,c/CM,Africa/Douala,fra,576i
 Afontovo.ru,SD,SD,,TRUE,s/RU-KYA,Asia/Krasnoyarsk,rus,576i
 AforevoMusicTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 AforevoTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
-AfortunadasTV.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+AfortunadasTV.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 AFPTV.fr,SD,SD,,TRUE,c/FR,America/Toronto,eng,576i
 AfraFilm.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,720p
 AfraSeries.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,720p
@@ -1633,7 +1633,7 @@ AhlouSunnahTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra;wol;arb,576i
 AhluAlQuranTV.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
 AhlulbaytTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 AhoraTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
-AhoraTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+AhoraTVTenerife.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 AHSAATVNetwork.us,SD,SD,,TRUE,ct/USMVO,America/New_York,eng,480i
 AhsanTV.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 AhsasTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
@@ -1713,7 +1713,7 @@ AL24News.dz,SD,SD,,TRUE,c/DZ,Africa/Algiers,ara;fra;eng,576i
 AlAanTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlabamaWeatherNetwork.us,SD,SD,,TRUE,c/US,America/New_York,eng,576i
 AlabbassiaTV.iq,HD,HD,,TRUE,c/IQ,Asia/Baghdad,ara,1080p
-AlacantiTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+AlacantiTV.es,SD,SD,,TRUE,s/ES-A,Europe/Madrid,spa,576i
 AlacocinaTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 AlafiaTV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra,576i
 AlahadTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
@@ -1783,7 +1783,7 @@ AlbUKTV.uk,SD,SD,,TRUE,c/UK,Europe/London,sqi;eng,576i
 AlcanceFMPLAYTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 AlcanceTV.mx,SD,SD,,TRUE,c/MX,America/Hermosillo,spa,480i
 AlcanceTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
-AlcarriaTV.es,SD,SD,,TRUE,c/ES,America/Mexico_City,spa,576i
+AlcarriaTV.es,SD,SD,,TRUE,s/ES-GU,Europe/Madrid,spa,576i
 AlcarrizosTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576i
 AlDafrahTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlDawahTV.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben,576i
@@ -1970,6 +1970,7 @@ AllSportsTVNetwork.us,SD,SD,,TRUE,c/US,America/Phoenix,eng,480i
 AlltheKPop.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 AllTimeMovies.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 AlltimeTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
+AllTV.ca,HD,HD,,TRUE,c/CA,America/Toronto,kor,1080i
 AllTV.ph,HD,HD,,FALSE,c/PH,Asia/Manila,tgl;eng,1080i
 AllTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
 AllWeddingsWEtv.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -2022,7 +2023,7 @@ AlMayadeenTV.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
 AlmayaTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 Almaznyykray.ru,SD,SD,,TRUE,s/RU-SA,Europe/Moscow,rus,576i
 AlMergabTV.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
-Almeria24hTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+Almeria24hTV.es,SD,SD,,TRUE,s/ES-AL,Europe/Madrid,spa,576i
 AlMerrikhTV.sd,SD,SD,,TRUE,c/SD,Africa/Khartoum,ara,576i
 AlminhajTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 AlMouridiyyahTV.sn,SD,SD,,TRUE,c/SN,Africa/Abidjan,fra;eng;ara,576i
@@ -2234,10 +2235,6 @@ AmenFMTV.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
 AmenTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 AmenTVSat.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra;lin,576i
 AmenuveveTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
-AmericaEstereoGuayaquil.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
-AmericaEstereoIbarra.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
-AmericaEstereoQuito.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
-AmericaEstereoTulcan.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 AmericaInternacional.ar,SD,SD,,TRUE,c/CL;c/PY;c/VE;c/UY;c/BO,America/Argentina/Buenos_Aires,spa,576i
 AmericaInternacional.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 AmericanClassics.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -2343,6 +2340,7 @@ Anaylos7.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 ANB.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
 AnbarTVChannel.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ANBNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
+AnbuTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 ANC.ph,HD,HD,,FALSE,c/PH,Asia/Manila,eng,1080i
 ANC.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng,480i
 ANCGlobal.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng,480i
@@ -2467,6 +2465,7 @@ AnimalShow.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 Animash.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
 AnimationPlus.us,SD,SD,,TRUE,c/US;c/CA,America/New_York,eng,1080p
 AnimationShowChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
+AnimationVideoPhotoWebTV.fr,HD,HD,,TRUE,r/WW,Europe/Paris,fra;eng,720p
 Animaux.fr,HD,HD,,FALSE,c/FR,Indian/Reunion,fra,1080i
 Animaux.fr,SD,SD,,TRUE,c/FR,Indian/Reunion,fra,576i
 Animax.de,SD,SD,,TRUE,c/DE,Asia/Tokyo,deu,576i
@@ -2564,7 +2563,6 @@ AntenaStars.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 AntenaSUR.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 AntenaTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 AntenaTV.mx,SD,SD,,TRUE,c/MX,America/Chihuahua,spa,480i
-AntenaUnoRadiovideo.ec,SD,SD,,TRUE,ct/ECCUE,America/Guayaquil,spa,480i
 ANTENNA2000sMovies.ru,HD,HD,,TRUE,r/WW,Europe/Moscow,rus,1080p
 Antenna2TV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 ANTENNA70sMovies.ru,HD,HD,,TRUE,r/WW,Europe/Moscow,rus,1080p
@@ -2813,6 +2811,7 @@ APlusBenin.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 APlusGuate.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 APlusInternational.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 APlusIvoire.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
+APlusKids.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 APlusKidsTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,eng,576i
 APlusKidsTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 APlusTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
@@ -2865,7 +2864,7 @@ AquiTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 AquiTV.us,WOST,WOST,,FALSE,c/PR,America/Puerto_Rico,eng,720p
 AraBel.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 ArabicaTV.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
-ArabiTV.es,SD,SD,,TRUE,s/ES-MC,Europe/Madrid,spa,576i
+ArabiTVYecla.es,SD,SD,,TRUE,s/ES-MC,Europe/Madrid,spa,576i
 ArabTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 AradanaTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 AragonTV.es,SD,SD,,TRUE,s/ES-AR,Europe/Madrid,spa,576i
@@ -3113,7 +3112,7 @@ AruljothiTV.in,SD,SD,,TRUE,c/IN;s/IN-TN,Asia/Kolkata,tam,576i
 ArundelTV.us,SD,SD,,TRUE,ct/USGBM,America/New_York,eng,480i
 ArussaTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 ARUTV.ee,SD,SD,,TRUE,c/EE,Europe/Tallinn,rus,576i
-ArutzHaYeladim.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
+ArutzHaYeladim.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,720p
 ArvanTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,720p
 ArvasTV.fi,SD,SD,,TRUE,c/FI,Europe/Helsinki,swe,576i
 ArvignonTV.cd,SD,SD,,TRUE,c/CD,Africa/Lubumbashi,fra,576i
@@ -3199,6 +3198,7 @@ AsiaTravelSatelliteTV.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho,576i
 AsiaTravelTV.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 AsiaTV.kg,SD,SD,,TRUE,c/KG,Asia/Bishkek,kir;rus,576i
 AsiaTV.lk,HD,HD,,TRUE,r/APAC;c/LK,Asia/Colombo,sin;tam;eng,720p
+AsiaTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 AsiaUHD.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 ASide.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 AsiesmiGenteTV.us,SD,SD,,TRUE,c/US;c/SV;c/GT;c/HN,America/New_York,spa,480i
@@ -3207,7 +3207,7 @@ AsilTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,ara,576i
 AsiriTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 AsiSucedeGuanajuato.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 AsluTV.mv,SD,SD,,TRUE,c/MV,Indian/Maldives,div,576i
-Asomavision.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+Asomavision.ec,SD,SD,,TRUE,s/EC-P;s/EC-G;s/EC-T,America/Guayaquil,spa,480i
 AsomdweeRadioTV.us,SD,SD,,TRUE,c/US;c/GH,America/New_York,eng,480i
 AsomLive24.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,asm,576i
 ASondeSalsa.pa,SD,SD,,TRUE,r/HISPAM,America/Panama,spa,480i
@@ -3782,6 +3782,7 @@ AztecaUS.us,WYAMLD,WYAM-LD,,FALSE,ct/USP43,America/Chicago,eng,480i
 AzTV.az,SD,SD,,TRUE,c/AZ,Asia/Baku,aze,576i
 AzufralCanalRegional.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 AzzurraTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
+B1.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 B1.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 B1.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 B15Fresnillo.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
@@ -3873,7 +3874,7 @@ BahrainSports2.bh,SD,SD,,TRUE,c/BH,Asia/Bahrain,ara,576i
 BahrainTV.bh,SD,SD,,TRUE,c/BH,Asia/Bahrain,ara,576i
 Bahry.kw,HD,HD,,TRUE,c/KW,Asia/Kuwait,ara,1080p
 BaichengTV.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
-BailenTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+BailenTV.es,SD,SD,,TRUE,ct/ESBAI,Europe/Madrid,spa,576i
 BainaTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 BaiteTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
 BajaiTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
@@ -4264,7 +4265,7 @@ BCTVChannel1079.us,SD,SD,,TRUE,ct/USBBR,America/New_York,eng,480i
 BCUCharmHD.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 BDCTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,576p
 BDESITV.sr,SD,SD,,TRUE,c/SR,America/Paramaribo,nld;hin,576i
-BDN.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
+BDNBadalona.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
 BDTelevision.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 Be1.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
 Be1Plus1hr.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
@@ -4292,6 +4293,7 @@ BeautyIQ.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BeautyON.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 BeautyTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,eng;sin,576i
 BeautyTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
+Beautyz.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 BeavercreekTelevision.us,SD,SD,,TRUE,ct/USVCR,America/New_York,eng,480i
 BeavisandButtHead.se,DK,DK,,FALSE,c/DK,Europe/Copenhagen,eng;dan,720p
 BeavisandButtHead.se,FI,FI,,FALSE,c/FI,Europe/Helsinki,eng;fin,720p
@@ -4485,6 +4487,7 @@ Bellavision.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 BelleAmie.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 BellevueTV.us,SD,SD,,TRUE,ct/USBVE,America/New_York,eng,480i
 BellezaAndina.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
+BellFibeTV1.ca,HD,HD,,TRUE,s/CA-ON;s/CA-QC,America/Toronto,eng;fra,1080i
 BellinghamGovernmentChannel.us,SD,SD,,TRUE,ct/USBJX,America/Los_Angeles,eng,480i
 BelmediaTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 BelmontTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
@@ -5899,7 +5902,7 @@ Cadena103TV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 CadenaA.bo,LaPaz,La Paz,,TRUE,c/BO,America/La_Paz,spa,576i
 CadenaA.bo,SantaCruz,Santa Cruz,,FALSE,c/BO,America/La_Paz,spa,576i
 CadenaCoversClasicos.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
-CadenaElite.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+CadenaEliteGranada.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 CadenaSalvacion.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 CadenaSurMultimedios.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 Cadenatres.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
@@ -5982,6 +5985,7 @@ CampusTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 CampusTV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
 CamTele3.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CamuTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
+CanadaChineseTelevision.ca,HD,HD,,TRUE,c/CA,America/Toronto,zho,1080i
 CanadaOne.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 CanadaStarTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 CanadianArabTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,ara,480i
@@ -6160,7 +6164,7 @@ Canal25ElJicaro.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
 Canal25Jundiai.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 Canal25Regional.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 Canal25Tenosique.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
-Canal25TV.es,SD,SD,,TRUE,ct/ESBRB,Europe/Madrid,spa,576i
+Canal25TVBarbastro.es,SD,SD,,TRUE,ct/ESBRB,Europe/Madrid,spa,576i
 Canal26.ar,SD,SD,,TRUE,c/AR,America/Argentina/Cordoba,spa,576i
 Canal26.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 Canal262.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
@@ -6291,7 +6295,7 @@ Canal40TVConcepcion.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 Canal41TVCableColorCaaguazu.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 Canal43Sudamericana.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 Canal44.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
-Canal45.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
+Canal45Andujar.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 Canal47TV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 Canal48Masaya.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
 Canal48Telesebaco.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
@@ -6351,7 +6355,7 @@ Canal54.es,SD,SD,,TRUE,s/ES-CL,Europe/Madrid,spa,576i
 Canal55ElLider.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
 Canal55TelemoriscoTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 Canal56.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
-Canal56.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+Canal56Castellon.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 Canal56FlatelTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 Canal56QuieroTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 Canal57.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
@@ -6483,7 +6487,7 @@ Canal8Salta.ar,SD,SD,,TRUE,s/AR-A,America/Argentina/Buenos_Aires,spa,576i
 Canal8Salto.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 Canal8SanJuan.ar,SD,SD,,TRUE,s/AR-J,America/Argentina/San_Juan,spa,576i
 Canal8SantaRosa.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
-Canal8Sincelejo.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+Canal8Sincelejo.co,SD,SD,,TRUE,ct/COSIJ,America/Bogota,spa,480i
 Canal8TelecableCarbonifera.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 Canal8Trinidad.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 Canal8TuNuevaVision.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
@@ -6557,7 +6561,7 @@ CanalC.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalC.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 CanalCableVision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CanalCalimaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
-CanalCapital.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+CanalCapital.co,SD,SD,,TRUE,ct/COBOG,America/Bogota,spa,480i
 CanalCaribe.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,480i
 CanalCartagena.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalCatolicodeNicaragua.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
@@ -6579,7 +6583,7 @@ CanalCocina.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 CanalCoinTV.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 CanalCongreso.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalCoop.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
-CanalCosta.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
+CanalCostaHuelva.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 CanalCulturalHuauchinango.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 CanalCulturaVenezuela.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 CanalCvision.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
@@ -6648,7 +6652,7 @@ CanaleEuropaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CanaleItalia.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CanaleItalia83.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CanaleItalia84.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
-CanalExtremadura.es,SD,SD,,TRUE,c/ES,America/Merida,spa,576i
+CanalExtremadura.es,SD,SD,,TRUE,s/ES-EX,Europe/Madrid,spa,576i
 CanalExtremaduraSatelite.es,SD,SD,,TRUE,r/EUR,America/Merida,spa,576i
 CanalFBN.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalFDR.br,SD,SD,,TRUE,ct/BRFOR,America/Fortaleza,por,480i
@@ -6694,7 +6698,7 @@ CanalLuzTelevision.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 CanalM.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 CanalM.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 CanalMacau.mo,SD,SD,,TRUE,c/MO,Asia/Macau,por,576i
-CanalMalagaRTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+CanalMalagaRTV.es,SD,SD,,TRUE,ct/ESAGP,Europe/Madrid,spa,576i
 CanalManaTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,576i
 CanalMas.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 CanalMasTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -6821,6 +6825,7 @@ CanalPlusKids.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 CanalPlusKuchnia.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 CanalPlusKyiLite.mm,SD,SD,,TRUE,c/MM,Asia/Yangon,mya,480i
 CanalPlusMaeMadi.mm,SD,SD,,TRUE,c/FR,Asia/Yangon,mya,480i
+CanalPlusMagic.fr,SD,SD,,TRUE,r/AFR,Europe/Paris,fra,576i
 CanalPlusMix.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 CanalPlusMotoGP.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 CanalPlusNovela1.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
@@ -6917,7 +6922,7 @@ CanalSol.gq,SD,SD,,TRUE,c/GQ,Africa/Malabo,spa,576i
 CanalSonTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalStar.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 CanalSTART.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,576i
-CanalSur.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+CanalSur.ec,SD,SD,,TRUE,ct/ECLOH,America/Guayaquil,spa,480i
 CanalSur.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 CanalSUR.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 CanalSur2.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
@@ -7037,7 +7042,7 @@ CapitalTVHD.np,HD,HD,,FALSE,c/NP,Asia/Kathmandu,nep;mai,1080p
 CapitalTVHD.np,SD,SD,,TRUE,c/NP,Asia/Kathmandu,nep,576i
 CappissimaMultimedial.cl,SD,SD,,TRUE,ct/CLARI,America/Santiago,spa,480i
 CapriCasino.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
-CaprichoTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+CaprichoTV.ec,SD,SD,,TRUE,ct/ECTEN,America/Guayaquil,spa,480i
 CapriFashion.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CAPSChannel15.us,SD,SD,,TRUE,ct/USVNT,America/New_York,eng,480i
 CAPSChannel6.us,SD,SD,,TRUE,ct/USVNT,America/New_York,eng,480i
@@ -7682,7 +7687,7 @@ CBS.us,WYFF,WYFF,,FALSE,ct/USGV9,America/New_York,eng,720p
 CBS.us,WYMTTV,WYMT-TV,,FALSE,ct/USUJL,America/New_York,eng,1080i
 CBS.us,WYOU,WYOU,,FALSE,ct/USSCR,America/New_York,eng,1080i
 CBS.us,WZMQ,WZMQ,,FALSE,ct/USMQT,America/Detroit,eng,1080i
-CBSenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
+CBSenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,720p
 CBSEuropa.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol;eng,576i
 CBSJustice.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 CBSJusticeAfrica.uk,SD,SD,,TRUE,r/AFR,America/Toronto,eng,576i
@@ -7694,7 +7699,7 @@ CBSNewsChicago.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
 CBSNewsColorado.us,SD,SD,,TRUE,c/US,America/Denver,eng,480i
 CBSNewsDetroit.us,SD,SD,,TRUE,c/US,America/Detroit,eng,480i
 CBSNewsDFW.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
-CBSNewsLosAngeles.us,SD,SD,,TRUE,c/US,America/Santiago,eng,480i
+CBSNewsLosAngeles.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,480i
 CBSNewsMiami.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CBSNewsMinnesota.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
 CBSNewsNewYork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -8127,6 +8132,7 @@ ChannelOneCIS.ru,SD,SD,,TRUE,r/CIS,Europe/Moscow,rus,576i
 ChannelOneEurasia.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz;rus,576i
 ChannelOneTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 ChannelPlusBuenaventura.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
+ChannelPunjabi.ca,HD,HD,,TRUE,ct/CAVAN,America/Vancouver,pan,1080i
 ChannelS.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben;eng,576i
 ChannelS.uk,SD,SD,,TRUE,c/UK;c/IE;c/BD,America/Toronto,ben;eng,576i
 Channels24.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
@@ -8456,6 +8462,7 @@ CielTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 CiftciTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 CIGTV.ky,SD,SD,,TRUE,c/KY,America/Cayman,eng,480i
 CihanTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,kur,576i
+CIITDT.ca,HD,HD,,TRUE,ct/CAWNP,America/Winnipeg,eng,1080i
 Cima.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 CIMIDITV.bf,SD,SD,,TRUE,c/BF,Africa/Ouagadougou,fra,576i
 CINAFTV.be,SD,SD,,TRUE,r/SSA,Europe/Brussels,fra,576i
@@ -8489,7 +8496,7 @@ CineCatastrophebyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 CineClick.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 CineClubTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 CinedAsiebyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
-Cineenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
+Cineenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,720p
 CineEspanolporMovistarPlusPlus.es,SD,SD,,TRUE,c/ES;c/AD,Europe/Madrid,spa,576i
 CineEstelar.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 CineFamiliar.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,576i
@@ -8500,7 +8507,7 @@ CineHispano.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,576i
 CineHorreurbyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 Cinejaja.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CineJomjomat.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
-CineLatino.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
+CineLatino.mx,SD,SD,,TRUE,c/MX;c/US,America/Mexico_City,spa,480i
 CineLatino.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 CineLife.us,SD,SD,,TRUE,c/US,America/Santiago,eng,480i
 Cinema.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
@@ -8544,6 +8551,7 @@ CinemaPlatino.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa;eng,480i
 CinemaPlatino2.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 CinemaPlus.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,eng,576i
 CinemaPlus.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+CineMaraton.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 CineMaraton.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 CinemaratonMoldova.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
 CinemaratonPlus.ro,HD,HD,,TRUE,c/RO,Europe/Bucharest,ron,1080i
@@ -8651,6 +8659,7 @@ CineTerror.us,BR,BR,,FALSE,c/BR,America/Sao_Paulo,por,720p
 CineTerror.us,LatAm,LatAm,,FALSE,r/LATAM,America/Los_Angeles,spa,720p
 CineTerror.us,US,US,,TRUE,c/US,America/Los_Angeles,spa,720p
 CineThrillersbyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
+Cinethronix.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 CineTV.mu,SD,SD,,TRUE,c/MU,Indian/Mauritius,fra;eng,576i
 Cinevault80s.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CinevaultWesterns.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -8785,7 +8794,7 @@ Citytv.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 CityTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 CityTV.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i
 CityTV20SantaMonica.us,SD,SD,,TRUE,ct/USSMO,America/New_York,eng,480i
-CitytvBogota.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+CitytvBogota.co,SD,SD,,TRUE,ct/COBOG,America/Bogota,spa,480i
 CityTVCarlsbad.us,SD,SD,,TRUE,ct/USCLD,America/Denver,eng,480i
 CityTVChannel341.us,SD,SD,,TRUE,ct/USCH3,America/New_York,eng;spa,480i
 CityTVLakewood.us,SD,SD,,TRUE,ct/USLQQ,America/New_York,eng,480i
@@ -8916,8 +8925,8 @@ CMCUSACountryMusicChannel.us,KURKLD,KURK-LD,,FALSE,ct/USSFO,America/Argentina/Co
 CMCUSACountryMusicChannel.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CMElCanaldelaMusica.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 CML13TV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
-CMMTV.es,HD,HD,,FALSE,ct/ESTOL,Europe/Madrid,spa,1080i
-CMMTV.es,SD,SD,,TRUE,ct/ESTOL,Europe/Madrid,spa,576i
+CMMTV.es,HD,HD,,FALSE,s/ES-CM,Europe/Madrid,spa,1080i
+CMMTV.es,SD,SD,,TRUE,s/ES-CM,Europe/Madrid,spa,576i
 CMNtv.us,SD,SD,,TRUE,ct/USTYM,America/New_York,eng,480i
 CMoreAction.se,HD,HD,,FALSE,c/SE,Europe/Stockholm,swe,1080i
 CMoreAction.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
@@ -9028,11 +9037,11 @@ CNCHDOnline.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CNCIpiales.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCJamundi.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCLaUnion.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
-CNCMedellin.co,HD,HD,,TRUE,c/CO,America/Bogota,spa,480p
-CNCMedellin.co,SD,SD,,FALSE,c/CO,America/Bogota,spa,480i
+CNCMedellin.co,HD,HD,,TRUE,ct/COMDE,America/Bogota,spa,480p
+CNCMedellin.co,SD,SD,,FALSE,ct/COMDE,America/Bogota,spa,480i
 CNCPalmira.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCPasto.co,SD,SD,,TRUE,ct/COPSO,America/Bogota,spa,480i
-CNCPereira.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
+CNCPereira.co,SD,SD,,TRUE,ct/COPEI,America/Bogota,spa,576i
 CNCQuindio.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCRegionCalima.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCSantaMarta.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
@@ -9044,7 +9053,7 @@ CNCTumaco.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCTV.us,SD,SD,,TRUE,ct/USSAN,America/Los_Angeles,eng;spa,480i
 CNCTVCaloto.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNCTVGranma.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,480i
-CNCValledupar.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+CNCValledupar.co,SD,SD,,TRUE,ct/COVUP,America/Bogota,spa,480i
 CNCWorld.cn,SD,SD,,TRUE,r/APAC;r/EUR,Asia/Shanghai,eng,576i
 CNCYumbo.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CNDFilmDiscoveryChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
@@ -9062,6 +9071,7 @@ CNJOITV.re,SD,SD,,TRUE,c/RE,Indian/Reunion,fra,576i
 CNLAmerica.kz,SD,SD,,TRUE,r/AMER,Asia/Almaty,kaz,576i
 CNLEurope.kz,SD,SD,,TRUE,r/EUR,Asia/Almaty,kaz,576i
 CNLSiberia.ru,SD,SD,,TRUE,s/RU-ALT;s/RU-IRK;s/RU-KEM;s/RU-KYA;s/RU-NVS;s/RU-OMS;s/RU-TOM;s/RU-TY;s/RU-KK;s/RU-AL,Asia/Omsk;Asia/Krasnoyarsk;Asia/Irkutsk,rus,576i
+CNMNoticias.ar,HD,HD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,720p
 CNMTV.mv,SD,SD,,TRUE,c/MV,Indian/Maldives,div,576i
 CNMTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 CNN.us,HD,HD,,FALSE,c/US,America/New_York,eng,576i
@@ -9548,7 +9558,7 @@ CosmoteSportHighlights.gr,HD,HD,,TRUE,c/GR,Europe/Athens,ell;eng,1080i
 CosmoteTVPromoChannel.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 Cosmovision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CostadelSolTV.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
-CostaNoroesteTV.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
+CostaNoroesteTVSanlucardeBarrameda.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 CostaRicaChannel.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,480i
 CostaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 CostaVerdeTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
@@ -10233,9 +10243,9 @@ CSIenespanol.us,SD,SD,,TRUE,c/US;r/HISPAM,America/New_York,spa,480i
 CSIMiami.us,BR,BR,,FALSE,c/BR,America/Sao_Paulo,por,720p
 CSIMiami.us,LatAm,LatAm,,FALSE,r/LATAM,America/Los_Angeles,spa,720p
 CSIMiami.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
-CSIMiamienespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
+CSIMiamienespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,720p
 CSINY.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
-CSINYenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
+CSINYenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,720p
 CSMystery.cz,SD,SD,,TRUE,c/CZ,Europe/Prague,ces,576i
 CSPAN.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CSPAN2.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -10649,6 +10659,7 @@ Dagestan.ru,SD,SD,,TRUE,s/RU-DA,Europe/Moscow,rus,576i
 DahkwaBass.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
 DAIFUchannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho;jpn,576i
 DaijiworldTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,kan;kok;eng,576i
+DailyDramaChannel.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,eng;heb,1080p
 DailyPostTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,pan,576i
 DakarActuTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 DakarTVInternational.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
@@ -11413,7 +11424,7 @@ DieNeueZeitTV.ch,SD,SD,,TRUE,c/CH;c/DE,Europe/Zurich,deu,576i
 DieuTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 DiezTVEncarnacion.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 DiezTVLasVillas.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
-DiezTVUbeda.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+DiezTVUbeda.es,SD,SD,,TRUE,ct/ESUBD,Europe/Madrid,spa,576i
 DiferenciaRadioTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 DiffrentStrokesArnold.us,Brazil,Brazil,,TRUE,c/BR,America/Sao_Paulo,por,480i
 DIG170.us,SD,SD,,TRUE,ct/USLOD,Europe/London,eng,480i
@@ -11533,6 +11544,7 @@ DiscoveryChannel.no,SD,SD,,TRUE,c/NO,America/Toronto,nor,576i
 DiscoveryChannel.nz,SD,SD,,TRUE,c/NZ,Pacific/Auckland,eng,576i
 DiscoveryChannel.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 DiscoveryChannel.pt,SD,SD,,TRUE,c/PT;c/AO;c/MZ,Europe/Lisbon,por,576i
+DiscoveryChannel.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,eng;ron,1080i
 DiscoveryChannel.ro,SD,SD,,TRUE,c/RO,America/Toronto,ron,576i
 DiscoveryChannel.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 DiscoveryChannel.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
@@ -11700,7 +11712,7 @@ DisneyChannelLatinAmerica.ar,South,South,,FALSE,c/AR;c/CL;c/PY;c/UY;c/PE;c/EC;c/
 DisneyChannelScandinavia.uk,SD,SD,,TRUE,c/SE;c/NO;c/DK;c/FI;c/IS;c/EE;c/LT;c/LV;c/GL;c/FO;c/AX,America/Toronto,eng,576i
 DisneyChannelSoutheastAsia.sg,Singapore,Singapore,,FALSE,c/SG,Asia/Singapore,zho;eng,480i
 DisneyChannelSoutheastAsia.sg,Taiwan,Taiwan,,TRUE,c/TW,Asia/Taipei,zho;eng,480i
-DisneyCinema.fr,SD,SD,,TRUE,c/FR,America/Toronto,fra;eng,576i
+DisneyCinema.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra;eng,576i
 DisneyInternationalHD.in,Digital,Digital,,FALSE,c/IN,Asia/Kolkata,eng,1080i
 DisneyInternationalHD.in,SD,SD,,TRUE,c/IN;c/BD;c/MV,Asia/Kolkata,eng,576i
 DisneyJr.fr,HD,HD,,FALSE,c/FR,Europe/Paris,fra,1080i
@@ -11712,10 +11724,10 @@ DisneyJrLatinAmerica.ar,North,North,,TRUE,c/MX;c/CO;c/VE;r/CENAMER;r/CARIB,Ameri
 DisneyJrLatinAmerica.ar,NorthHD,North HD,,FALSE,c/MX;c/CO;c/VE;r/CENAMER;r/CARIB,America/Mexico_City;America/Bogota,spa,1080i
 DisneyJrLatinAmerica.ar,South,South,,FALSE,c/AR;c/CL;c/PY;c/UY;c/BO;c/PE;c/EC,America/Argentina/Buenos_Aires;America/Santiago,spa,576i
 DisneyJrLatinAmerica.ar,SouthHD,South HD,,FALSE,c/AR;c/CL;c/PY;c/UY;c/BO;c/PE;c/EC,America/Argentina/Buenos_Aires;America/Santiago,spa,1080i
-DisneyJunior.bg,SD,SD,,TRUE,c/BG,America/Toronto,bul,576i
+DisneyJunior.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 DisneyJunior.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
-DisneyJunior.cz,SD,SD,,TRUE,c/CZ,America/Toronto,ces,576i
-DisneyJunior.es,SD,SD,,TRUE,c/ES,America/Toronto,spa,576i
+DisneyJunior.cz,SD,SD,,TRUE,c/CZ,Europe/Prague,ces,576i
+DisneyJunior.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 DisneyJunior.gr,SD,SD,,TRUE,c/GR;c/CY;c/MT,Europe/Athens,eng,576i
 DisneyJunior.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 DisneyJunior.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,eng,576i
@@ -11792,6 +11804,7 @@ DizzimTV.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,eng,576i
 DjakTV.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 Djay.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 DjayRetro.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
+DJDUROTV.us,SD,SD,,TRUE,c/US;c/DO,America/New_York,spa,576i
 DJLonchoTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa;eng,480i
 DjomaTV.gn,SD,SD,,TRUE,c/GN,Africa/Conakry,fra,576i
 DK24x7News.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,guj,576i
@@ -12132,7 +12145,7 @@ ducktv.sk,HD,HD,,FALSE,r/EUR;r/SAS;r/MIDEAST,Europe/Bratislava,eng,1080i
 ducktv.sk,SD,SD,,TRUE,r/EUR;r/SAS;r/MIDEAST,Europe/Bratislava,eng,576i
 ducktvPLUS.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
 DudelangeTV.lu,SD,SD,,TRUE,c/LU,Europe/Luxembourg,ltz,576i
-DuendeTv.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+DuendeTv.ec,SD,SD,,TRUE,ct/ECEQC,America/Guayaquil,spa,480i
 DuhkWaBas.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
 DukhNivaran.ca,SD,SD,,TRUE,c/CA,America/Toronto,pan,480i
 DukhnivaranPatialaLive.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,pan,1080i
@@ -12169,7 +12182,7 @@ Duo5.ee,SD,SD,,TRUE,c/EE,Europe/Tallinn,est,576i
 Duo6.ee,SD,SD,,TRUE,c/EE,Europe/Tallinn,est,576p
 Duo7.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,rus,576i
 DurangaldekoTelebista.es,SD,SD,,TRUE,s/ES-PV,Europe/Madrid,eus,576i
-DuranTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+DuranTV.ec,SD,SD,,TRUE,ct/ECDUN,America/Guayaquil,spa,480i
 DuraznoTV.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 DurgianaLive.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,pan,1080i
 DurontoTV.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben,576i
@@ -12346,7 +12359,7 @@ EcoMediaTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 EconomyChannel.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 EcosCanal57.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
 ECOTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
-EcotelTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+EcotelTV.ec,SD,SD,,TRUE,ct/ECLOH,America/Guayaquil,spa,480i
 EcoTV.ar,SD,SD,,TRUE,ct/ARTDL,America/Argentina/Buenos_Aires,spa,576i
 EcoTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 EcoTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,1080i
@@ -12494,7 +12507,7 @@ ElCanaldelFutbol3.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 ElCanalFeliz.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 ElCentroTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 ElChavoTV.mx,HD,HD,,TRUE,c/MX,America/Mexico_City,spa,720p
-Elche7TV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+Elche7TV.es,SD,SD,,TRUE,ct/ESECE,Europe/Madrid,spa,576i
 ElClubdelaComedia.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 ElComisario.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 ElConfidencialTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
@@ -13097,7 +13110,7 @@ EstTVNeamt.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 Estudeemcasa.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 Estudio5.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 EstudioTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
-EsTuTele.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+EsTuTeleMadrid.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 ESTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 ESTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 ESTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -13106,9 +13119,9 @@ ESTVCanalPeninsular.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 EStyloTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 EswatiniTV.sz,SD,SD,,TRUE,c/SZ,Africa/Mbabane,eng;ssw,576i
 EtapliusTV.lt,SD,SD,,TRUE,c/LT,Europe/Vilnius,lit,576i
-ETB1.es,SD,SD,,TRUE,ct/ESBIO,Europe/Madrid,eus,576i
+ETB1.es,SD,SD,,TRUE,s/ES-PV,Europe/Madrid,eus,576i
 ETB1On.es,HD,HD,,TRUE,c/ES,Europe/Madrid,eus,1080i
-ETB2.es,SD,SD,,TRUE,ct/ESBIO,Europe/Madrid,spa,576i
+ETB2.es,SD,SD,,TRUE,s/ES-PV,Europe/Madrid,spa,576i
 ETB2On.es,HD,HD,,TRUE,c/ES,Europe/Madrid,eus,1080i
 ETB3.es,SD,SD,,TRUE,ct/ESBIO,Europe/Madrid,eus,576i
 ETB4.es,SD,SD,,TRUE,ct/ESBIO,Europe/Madrid,eus;spa,576i
@@ -13851,7 +13864,7 @@ FightFactor.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 FightingSpirit.fr,SD,SD,,TRUE,c/FR,Europe/Paris,eng;fra,576i
 FIGHTINGTVSamurai.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 FightKlub.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
-FightNetwork.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+FightNetwork.ca,SD,SD,,TRUE,c/CA;c/US,America/Toronto,eng,480i
 FightNight.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 FightSports.us,SD,SD,,TRUE,r/SEA;r/EMEA;r/ASIA,America/New_York,eng,480i
 Fightstream.nl,SD,SD,,TRUE,r/AMER;r/EMEA;r/APAC,Europe/Amsterdam,eng,576i
@@ -14119,7 +14132,6 @@ FMHMovies.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
 FMITALIA.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 FMKitschTV.cl,SD,SD,,TRUE,ct/CLCCP,America/Santiago,spa,480i
 FMMasLongavi.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-FMMundo.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 FMN.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 FMNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 FMPlusTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
@@ -14182,6 +14194,7 @@ FOLLYTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 FolxMusicTelevision.de,SD,SD,,TRUE,c/DE,Europe/Ljubljana,deu,576i
 FolxSlovenija.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,deu,576i
 FomixTV.nl,HD,HD,,TRUE,c/NL;c/BE,Europe/Amsterdam,nld,1080p
+FOMO.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 FONDAKIZTV.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 FondationMaluwaTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 FonixTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
@@ -14786,6 +14799,7 @@ FreeTV.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 FreeTV.mg,SD,SD,,TRUE,c/MG,Indian/Antananarivo,mlg,576i
 FreeTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 FreeTV82.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
+FreeTVMoviesFeelGood.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,eng;fra;heb,1080p
 FrenchLover.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,eng;fra,576i
 FrenchLoverTV.fr,SD,SD,,TRUE,r/EUR,Europe/Paris,eng,576i
 FrequenceNovelas.fr,SD,SD,,TRUE,c/FR;c/CH,Europe/Paris,fra,576i
@@ -14824,6 +14838,7 @@ FrontRoyalChannel7.us,SD,SD,,TRUE,ct/USFRR,America/New_York,eng,480i
 FrontTV.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 FrootTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 FrusnaVagar.se,SE,SE,,TRUE,c/SE,Europe/Stockholm,eng;swe,720p
+FryComsTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 FS1Salzburg.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu,576i
 FSMCongress.fm,SD,SD,,TRUE,c/FM,Pacific/Guadalcanal,eng,576i
 FTC.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
@@ -14893,7 +14908,7 @@ FUELTV.pt,EMEA,EMEA,Europe,TRUE,r/EMEA,Europe/Lisbon,eng,1080p
 FUELTV.pt,US,US,,FALSE,r/AMER,America/Los_Angeles,eng,1080p
 FuengirolaTV.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 FuenteParaguayTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
-FuerteventuraTV.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+FuerteventuraTV.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 FUFATV.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,eng,576i
 FujairahTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 FujianChildrensChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
@@ -14996,8 +15011,6 @@ FXLatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Air
 FXLife.ee,SD,SD,,TRUE,c/EE,Europe/Athens,est,576i
 FXLife.gr,HD,HD,,TRUE,c/GR;c/CY,Europe/Athens,ell;eng,1080i
 FXLife.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-FXM.us,East,East,,TRUE,c/US,America/New_York,eng,480i
-FXM.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 FXMiddleEast.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 FXMLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,spa;eng,480i
 FXMLatinAmerica.us,BrazilHD,Brazil HD,,FALSE,c/BR,America/Sao_Paulo,spa;eng,1080i
@@ -15053,7 +15066,7 @@ GalaxyTV.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,eng,576i
 GalaxyTVLagos.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 GalaxyUniversalNetwork.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 GalerasTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
-GaliciaTVAmerica.es,SD,SD,,TRUE,ct/ESSCQ,Europe/Madrid,glg;spa,576i
+GaliciaTVAmerica.es,SD,SD,,TRUE,r/AMER,Europe/Madrid,glg;spa,576i
 GaliciaTVEuropa.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
 GaliKurdistan.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,kur,576i
 GalleroSoy.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
@@ -15579,7 +15592,7 @@ GODTVAfrica.za,SD,SD,,TRUE,r/AFR,Africa/Johannesburg,eng,576i
 GODTVAsia.uk,SD,SD,,TRUE,r/APAC,Europe/London,eng,576i
 GoGoPlayTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,480i
 GoheTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
-GoienaEus.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+GoienaEus.es,SD,SD,,TRUE,s/ES-SS,Europe/Madrid,spa,576i
 GoierriIrratiTelebista.es,SD,SD,,TRUE,ct/ESZIU,Europe/Madrid,eus,576i
 Gol.es,HD,HD,,FALSE,c/ES,Europe/Madrid,spa,1080i
 Gol.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
@@ -16212,7 +16225,7 @@ GTVPisco.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 GTVSportsPlus.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 GuacaraTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 GuadalupeMedia.bz,SD,SD,,TRUE,c/BZ,America/Belize,eng,480i
-GuadaTV.es,SD,SD,,TRUE,c/ES,America/Mexico_City,spa,576i
+GuadaTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 Guadeloupe1ere.gp,SD,SD,,TRUE,c/GP,America/Guadeloupe,fra;gcf,480i
 Guadeloupe4TV.gp,SD,SD,,TRUE,c/GP,America/Guadeloupe,fra;gcf,480i
 GuaimacaTV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,576i
@@ -17252,7 +17265,9 @@ HollywoodClassicsColor.us,SD,SD,,TRUE,c/US,America/New_York,eng,576i
 HollywoodKino.mn,HD,HD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,1080i
 HollywoodMovieChannel.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 HollywoodSuite00sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HollywoodSuite2010sPlus.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HollywoodSuite70sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HollywoodSuite80s90s.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HollywoodSuite80sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HollywoodSuite90sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HollywoodTsuvral.mn,HD,HD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,1080i
@@ -17453,6 +17468,7 @@ HPATVEducationalChannel95.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPATVGovernmentChannel96.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPATVPublicChannel5.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPItv.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HPItvCanada.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HPItvInternational.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HPItvWest.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HPSTV.cm,SD,SD,,TRUE,c/CM;c/CI;c/SN,Africa/Douala,fra,576i
@@ -17696,7 +17712,7 @@ HuelvaConectaTV.es,HD,HD,,TRUE,s/ES-H,Europe/Madrid,spa,720p
 HuelvaTV.es,SD,SD,,TRUE,ct/ESHUV,Europe/Madrid,spa,576i
 HuescaTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 HugjilTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
-HuilaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+HuilaTV.co,SD,SD,,TRUE,s/CO-HUI,America/Bogota,spa,480i
 HuizhouTVNewsIntegratedChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 HulchulTVCanada.ca,SD,SD,,TRUE,c/CA;c/IN,America/Toronto,hin,480i
 HuligTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
@@ -17856,7 +17872,7 @@ IciRadioCanadaTele.ca,CBOFTDT,CBOFT-DT,,FALSE,ct/CAOTT,America/Toronto,fra,480i
 IciRadioCanadaTele.ca,CBUFTDT,CBUFT-DT,,FALSE,ct/CAVAN,America/Vancouver,fra,480i
 IciRadioCanadaTele.ca,CBVTDT,CBVT-DT,,FALSE,ct/CAQUE,America/Toronto,fra,480i
 IciRadioCanadaTele.ca,CBWFTDT,CBWFT-DT,,FALSE,ct/CAWNP,America/Winnipeg,fra,480i
-IciRadioCanadaTele.ca,CBXFTDT,CBXFT-DT,,FALSE,ct/CAEDM,America/Edmonton,eng,480i
+IciRadioCanadaTele.ca,CBXFTDT,CBXFT-DT,,FALSE,ct/CAEDM,America/Edmonton,fra,480i
 IciRadioCanadaTele.ca,CJBRDT,CJBR-DT,,FALSE,ct/CARIM,America/Toronto,fra,480i
 IciRadioCanadaTele.ca,CJDGDT,CJDG-DT,,FALSE,ct/CAYVO,America/Toronto,fra,480i
 IciRadioCanadaTele.ca,CJDGTV,CJDG-TV,,FALSE,ct/CAYLS,America/Toronto,fra,480i
@@ -18009,7 +18025,8 @@ ImagineShowbiz.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 ImaiTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,tam,576i
 ImamAliTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamAsrTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
-ImamHusseinTV1.iq,SD,SD,,TRUE,c/IQ,Asia/Tehran,fas,576i
+IMAMHUSSEINTV1.ir,HD,HD,,TRUE,c/IR,Asia/Tehran,fas,1080p
+ImamHusseinTV1.ir,SD,SD,,TRUE,c/IQ,Asia/Tehran,fas,576i
 ImamHusseinTV2.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamHusseinTV3.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,eng,576i
 ImamHusseinTV4.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,urd,576i
@@ -18018,7 +18035,7 @@ ImamHusseinTV6.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,fas,576i
 ImaniTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
 ImanleAfricaTV.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 ImanTV.us,SD,SD,,TRUE,c/US;c/AF,America/New_York,pus,480i
-ImasTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+ImasTVCiudadReal.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 ImayamTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 IMC.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 IMEARTH.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,1080p
@@ -18195,7 +18212,7 @@ InteractivaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 InteractivoTelevision.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 InteralmeriaTV.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 InterAz.ru,SD,SD,,TRUE,c/RU;c/AZ,Europe/Moscow,aze,576i
-IntercomarcalTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+IntercomarcalTVAlicante.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 IntercomTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 IntermediaTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 InterPlus.ua,HD,HD,,FALSE,r/EU,Europe/Kyiv,rus;ukr,576i
@@ -19177,6 +19194,7 @@ JewelryTV.us,WROBLD,WROB-LD,,FALSE,ct/USTOP,America/Chicago,eng,480p
 JewelryTV.us,WSWFLD,WSWF-LD,,FALSE,ct/USORL,America/New_York,eng,480i
 JewelryTV.us,WTBSLD,WTBS-LD,,FALSE,ct/USATL,America/New_York,eng,480i
 JewelryTV.us,WUTFTV,WUTF-TV,,FALSE,ct/USORH,America/New_York,eng,480i
+JewelryTV.us,WWDP,WWDP,,FALSE,ct/USNOW,America/New_York,eng,480i
 JewelryTV.us,WWJX,WWJX,,FALSE,ct/USJAN,America/Chicago,eng,480i
 JewelryTV2.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 JewelryTVExtra.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -19375,7 +19393,6 @@ JTV.id,SD,SD,,TRUE,ct/IDSUB,Asia/Jakarta,ind,576i
 JTV.kr,SD,SD,,TRUE,ct/KRJNJ,Asia/Seoul,kor,480i
 JTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 JTV.us,SD,SD,,TRUE,ct/USJAN,America/Chicago,eng,480i
-JTV.us,WWDP,WWDP,,FALSE,ct/USNOW,America/New_York,eng,480i
 JTVChannel77.us,SD,SD,,TRUE,ct/USNJJ,America/Chicago,eng,480i
 JTVCorinto.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
 JTVDigital.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
@@ -19623,6 +19640,7 @@ KanalB.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 KanalD.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 KanalD.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 KanalD.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
+KanalD2.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 KanalD2.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,rom,576i
 KanalDDrama.al,SD,SD,,TRUE,c/AL,Europe/Tirane,sqi,576i
 KanalDDrama.tr,SD,SD,,TRUE,r/HISPAM,Europe/Istanbul,sqi;tur;spa,576i
@@ -19682,6 +19700,7 @@ KaposTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 KappaTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
 KaradenizTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 Karameesh.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
+KaraokeChannel.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb;eng,1080p
 KarapuzTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 KarariTV.sd,SD,SD,,TRUE,c/SD,Africa/Khartoum,ara,576i
 KaravanaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
@@ -20719,11 +20738,11 @@ La1.es,HEVC,HEVC,,FALSE,c/ES,Europe/Madrid,spa,1080p
 La1.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 La1.es,UHD,UHD,4K,FALSE,c/ES,Europe/Madrid,spa,2160p
 La100.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
-La1Canarias.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+La1Canarias.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 La1Catalunya.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,spa;cat,576i
 La2.es,HEVC,HEVC,,FALSE,c/ES,Europe/Madrid,spa,1080p
 La2.es,SD,SD,,TRUE,c/ES;c/AD,Europe/Madrid,spa,576i
-La2Canarias.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+La2Canarias.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 La2Catalunya.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat;spa,576i
 LA36.us,SD,SD,,TRUE,ct/USLAX,America/Santiago,eng,480i
 La4Italia.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -20984,7 +21003,6 @@ LaImagendeTierraCaliente.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 LaIslillaTV.pe,SD,SD,,TRUE,s/PE-PIU,America/Lima,spa,480i
 LaisvesTV.lt,SD,SD,,TRUE,c/LT,Europe/Vilnius,lit,576i
 LaJOIETV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
-LaKalle.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 LaKalleTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 LakeFrontTV.us,SD,SD,,TRUE,s/US-FL,America/New_York,eng,480i
 LakeHavasuCity4.us,SD,SD,,TRUE,s/US-AR,America/New_York,eng,480i
@@ -21051,7 +21069,7 @@ LaNacionPlus.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 LanaTV.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
 LanaTVPlus.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
 LancangMekongInternationalChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
-LancelotTV.es,SD,SD,,TRUE,c/ES,Atlantic/Canary,spa,576i
+LancelotTVLanzarote.es,SD,SD,,TRUE,c/ES,Atlantic/Canary,spa,576i
 LancoTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 LandeckTV.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu,576i
 Landeskanal.li,SD,SD,,TRUE,c/LI,Europe/Vaduz,deu,576i
@@ -21070,7 +21088,6 @@ LansingerlandTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 LansingSchoolDistrictChannel21.us,SD,SD,,TRUE,ct/USLAN,America/Detroit,eng,480i
 LanthungTV.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 LaNuestra.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-LaNuevaRadioTV977.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 LaNuevaRadioYA.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
 LaNuevaVisionHD.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
 LaNuovaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -21138,7 +21155,7 @@ Lasreglasdeljuego.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 LasTortugasNinja.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,720p
 LaSultanadelEsteTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 LasVegasTonightwithDaleDavidson.us,HD,HD,,TRUE,c/US,America/New_York,eng,1080p
-LatacungaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+LatacungaTV.ec,SD,SD,,TRUE,ct/ECLAT,America/Guayaquil,spa,480i
 LATAMTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 LaTele.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,fra,576i
 LaTele.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
@@ -21653,6 +21670,7 @@ LocomotionTV.do,SD,SD,,TRUE,r/HISPAM;c/ES,America/Santo_Domingo,spa,480i
 LocoTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 LOETV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 LofTelevision.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
+Logi.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,720p
 Logo.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 Logo.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 LogoPlutoTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -21764,7 +21782,7 @@ LoveNature.ca,4KCzechia,4K Czechia,,FALSE,c/CZ;c/SK,America/Toronto,ces,576i
 LoveNature.ca,Czechia,Czechia,,FALSE,c/CZ;c/SK,America/Toronto,ces,576i
 LoveNature.ca,HD,HD,,FALSE,c/CA,America/Toronto,eng;zho;tur;bul;ces;hun;rus;spa,1080i
 LoveNature.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;zho;tur;bul;ces;hun;rus;spa,480i
-LoveNatureenEspanol.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+LoveNatureenEspanol.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 LoveofJesusTV.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,eng,576i
 LovePets.ca,US,US,,TRUE,c/US,America/New_York,eng,1080p
 LoveRevolutionTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
@@ -21997,7 +22015,7 @@ MaduTV.id,SD,SD,,TRUE,ct/IDTLU,Asia/Jakarta,ind,576i
 MadViral.gr,HD,HD,,TRUE,c/GR,Europe/Athens,ell,1080i
 MadWorld.gr,SD,SD,,TRUE,c/US;c/CA;c/AU,Europe/Athens,ell,576i
 MaeilBusinessTV.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
-MaestratTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+MaestratTV.es,SD,SD,,TRUE,s/ES-CS,Europe/Madrid,spa,576i
 Maestro.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 MaEzerSemayTV.us,SD,SD,,TRUE,c/US;c/ER,America/Chicago,amh,480i
 MafkenTV.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i
@@ -22160,7 +22178,7 @@ ManaraTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,hau,576i
 ManasBhakti.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 ManasTV.kg,SD,SD,,TRUE,c/KG,Asia/Bishkek,kir;tur,576i
 ManaTserkovOnlayn.pt,SD,SD,,TRUE,c/PT,Europe/Lisbon,rus,576i
-Manavision.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+Manavision.ec,SD,SD,,TRUE,ct/ECPVO,America/Guayaquil,spa,480i
 ManchesterPublicTVChannel16.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
 ManchesterPublicTVChannel22.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
 ManchesterPublicTVChannel23.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
@@ -22221,7 +22239,7 @@ MaraoTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 MarathiTalkies.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mar,576i
 Maraya.sa,HD,HD,,TRUE,c/SA,Asia/Riyadh,ara,1080p
 MarayTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-MarcaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+MarcaTV.ec,SD,SD,,TRUE,ct/ECLAT,America/Guayaquil,spa,480i
 MarcoPoloTravelTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 MarcoPoloTV.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 MaregoTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
@@ -22245,7 +22263,7 @@ MarinaTV.kw,SD,SD,,TRUE,c/KW,Asia/Kuwait,ara,576i
 MarinTVCommunityChannel.us,SD,SD,,TRUE,ct/USSRF,America/Argentina/Mendoza,eng;spa,480i
 MarinTVEducationalChannel.us,SD,SD,,TRUE,ct/USSRF,America/Argentina/Mendoza,eng;spa,480i
 MarinTVGovernmentChannel.us,SD,SD,,TRUE,ct/USSRF,America/Argentina/Mendoza,eng;spa,480i
-MarioPintoTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+MarioPintoTV.ec,SD,SD,,TRUE,ct/ECMCH,America/Guayaquil,spa,480i
 MariquitaStereo.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 MaritimaTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 MarjaeyatTVArabic.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
@@ -22292,6 +22310,7 @@ MASBUS.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 MasChic.ar,NorthAmerica,NorthAmerica,,FALSE,c/US;c/PR,America/Argentina/Buenos_Aires,spa;eng,576i
 MasChic.ar,Panregional,Panregional,,TRUE,r/LATAM;r/CARIB,America/Argentina/Buenos_Aires,spa,576i
 MasCiclismoTV.cr,SD,SD,,TRUE,c/CR,America/La_Paz,spa,480i
+MASEMTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng;aka,1080p
 MasFM.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 MasharikiTV.bi,SD,SD,,TRUE,c/BI,Africa/Bujumbura,eng;fra;run;swa,576i
 MasharikiTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng;swa,576i
@@ -22355,6 +22374,7 @@ MatchStrana.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 MatchUltra.ru,4K,4K,,TRUE,c/RU,Europe/Moscow,rus,576i
 Matele.be,HD,HD,,FALSE,c/BE,Europe/Brussels,fra,1080i
 Matele.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
+MathaTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 MathrubhumiNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
 MaticesTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 MatiguasTVCanal42.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
@@ -22616,6 +22636,7 @@ MegaChannel.gr,HD,HD,,FALSE,c/GR,Europe/Athens,ell,1080i
 MegaChannel.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 MegaChapines.gt,SD,SD,,TRUE,c/GT,America/Argentina/Cordoba,spa,480i
 MegaCineTV.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
+MegaCosmos.ca,HD,HD,,TRUE,c/CA,America/Toronto,ell,1080i
 MegaExtrenoHD.us,HD,HD,,TRUE,c/US;r/LATAM,America/New_York,spa;eng,720p
 MegaFiccion.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 MegafonTV.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
@@ -22641,7 +22662,7 @@ MegaTV.np,SD,SD,,TRUE,c/NP,Asia/Kathmandu,nep,576i
 MegaTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 MegaTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 MegaTV.us,WKPV,WKPV,,FALSE,c/PR,America/Puerto_Rico,spa,1080i
-MegaTV.us,WSBSTV,WSBS-TV,,FALSE,ct/USEYW,America/New_York,eng,1080i
+MegaTV.us,WSBSTV,WSBS-TV,,FALSE,ct/USEYW,America/New_York,spa,1080i
 MegaTV.us,WVOZTV,WVOZ-TV,,FALSE,c/PR,America/Puerto_Rico,spa,1080i
 MegaTVArequipa.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 MegaTVJaen.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
@@ -22725,6 +22746,7 @@ MerejaTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
 MeribaTV.zw,SD,SD,,TRUE,c/ZW,Africa/Harare,eng,576i
 MeridianoTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 MeritStreet.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+MeritTV.ca,SD,SD,,TRUE,c/CA,America/Edmonton,eng,480i
 MeritTV.us,KAAHTV,KAAH-TV,,FALSE,ct/USHNL,Pacific/Honolulu,eng,720p
 MeritTV.us,KDORTV,KDOR-TV,,FALSE,ct/USBVO,America/Chicago,eng,720p
 MeritTV.us,KDTXTV,KDTX-TV,,FALSE,ct/USDAL,America/Chicago,eng,720p
@@ -23104,8 +23126,8 @@ MexiquenseTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 MeydanTV.de,SD,SD,,TRUE,c/DE;c/AZ,Europe/Berlin,aze,576i
 Mezhdunet.ru,SD,SD,,TRUE,s/RU-KEM,Europe/Moscow,rus,576i
 MezokovesdiTelevizio.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
-Mezzo.fr,SD,SD,,TRUE,c/FR,Europe/Paris,eng,576i
-MezzoLive.fr,SD,SD,,TRUE,c/FR;c/RU;c/BA,Europe/Paris,eng,576i
+Mezzo.fr,SD,SD,,TRUE,c/FR,Europe/Paris,eng;fra,576i
+MezzoLive.fr,SD,SD,,TRUE,c/FR;c/RU;c/BA,Europe/Paris,eng;fra,576i
 mfm.lb,HD,HD,,TRUE,c/LB,Asia/Beirut,ara,1080p
 MFMTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 MGGTV.fr,SD,SD,,TRUE,c/FR;c/IT,Europe/Paris,fra,576i
@@ -23305,7 +23327,7 @@ MiRadioTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 Mirador.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 MiramarTV.us,SD,SD,,TRUE,ct/USMMR,America/New_York,eng,480i
 MiramaxTV.pe,SD,SD,,TRUE,c/PE,America/Tegucigalpa,spa,480i
-MirameTV.es,SD,SD,,TRUE,c/ES,Atlantic/Canary,spa,576i
+MirameTV.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 MiranteNews.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 MiranTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 Miras.tm,SD,SD,,TRUE,c/TM,Asia/Ashgabat,tuk,576i
@@ -23756,6 +23778,7 @@ MongolsatPromo.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 MongolTsuvral.mn,HD,HD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,1080i
 MongolTV.mn,Plus1,+1,,FALSE,c/MN,Asia/Ulaanbaatar,mon,576i
 MongolTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
+Monichatglobal.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 MoniTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 MONO29.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 MONO29Plus.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
@@ -25068,6 +25091,7 @@ NatureTime.ca,UK,UK,,FALSE,c/UK,Europe/London,eng,1080p
 NatureTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 Naturkanal1.no,SD,SD,,TRUE,c/NO,Europe/Oslo,nor,576i
 NATV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
+NatyfTV.ca,HD,HD,,TRUE,ct/CAMTR,America/Toronto,fra,1080i
 Nauchpop.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Naughty.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,eng,576i
 Nauka.ru,International,International,,FALSE,c/RU,Europe/Moscow,rus,576i
@@ -25721,7 +25745,7 @@ News1.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 News11.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 News12Bronx.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 News12Brooklyn.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-News12Conneticut.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+News12Conneticut.us,SD,SD,,TRUE,s/US-CT,America/New_York,eng,480i
 News12HudsonValley.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 News12LongIsland.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 News12NewJersey.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -26074,6 +26098,7 @@ NHLCenterIce9.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 NHLCentreIce1.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce10.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce11.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
+NHLCentreIce12.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 NHLCentreIce2.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce3.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce4.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
@@ -26162,8 +26187,8 @@ NickelodeonCIS.kz,SD,SD,,TRUE,r/CIS,Asia/Almaty,rus,576i
 NickelodeonClasico.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,720p
 NickelodeonClassico.us,BR,BR,,TRUE,c/BR,America/Sao_Paulo,por,720p
 NickelodeonClassics.de,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Berlin,deu,720p
-Nickelodeonenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
-NickelodeonFlanders.be,SD,SD,,TRUE,c/BE,America/Toronto,nld,576i
+Nickelodeonenespanol.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,720p
+NickelodeonFlanders.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
 NickelodeonGlobal.uk,SD,SD,,TRUE,r/EUR,Europe/London,eng,576i
 NickelodeonJunior.fr,SD,SD,,TRUE,c/FR;c/CH;c/MU;c/MG;c/KM;c/HT;r/SSA,Europe/Paris,fra,576i
 NickelodeonLatinAmerica.us,North,North,,FALSE,c/MX,America/New_York,spa,480i
@@ -26215,7 +26240,7 @@ NickJr.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,eng,1080p
 NickJrAfrica.za,SD,SD,,TRUE,r/SSA,Africa/Johannesburg,eng;amh,576i
 NickJrArabia.ae,SD,SD,,TRUE,r/MENA,Europe/Madrid,ara;eng,576i
 NickJrAsia.sg,HD,HD,,FALSE,r/SEA,America/Toronto,eng,1080i
-NickJrAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Singapore,ind;eng,576i
+NickJrAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Singapore,ind;eng,1080p
 NickJrAsia.sg,SD,SD,,TRUE,r/SEA,America/Toronto,eng,576i
 NickJrClub.au,AU,AU,,TRUE,c/AU,Australia/Sydney,eng,720p
 NickJrClub.de,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Berlin,deu,720p
@@ -26425,6 +26450,7 @@ NordBeninTV.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 NordicChannel.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 NordiskkrimfraViaplay.se,NO,NO,,TRUE,c/NO,Europe/Oslo,eng;nor,720p
 NordliichtTV.lu,SD,SD,,TRUE,c/LU,Europe/Luxembourg,ltz,576i
+NordTV24.de,HD,HD,Main,TRUE,c/DE,Europe/Berlin,deu,1080p
 NorfolkTV48.us,SD,SD,,TRUE,ct/USORF,America/New_York,eng,480i
 NorHayastanTV.am,SD,SD,,TRUE,c/AM,Asia/Yerevan,hye,576i
 NorocTV.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
@@ -26437,7 +26463,7 @@ NortenaTv.ve,HD,HD,,TRUE,s/VE-K,America/Caracas,spa,720p
 NorteTV.ar,SD,SD,,TRUE,ct/ARSMC,America/Argentina/Buenos_Aires,spa,576i
 NorteTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 Nortevision.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
-Nortevision.es,SD,SD,,TRUE,s/ES-CN,Europe/Madrid,spa,576i
+Nortevision.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 NorthAfricaTV.uk,SD,SD,,TRUE,c/UK;c/MA;c/DZ;c/TN;c/MR,Europe/London,ara,576i
 NorthBrunswickTV15.us,SD,SD,,TRUE,s/US-NJ,America/New_York,eng,480i
 NorthCarolinaChannel.us,SD,SD,,TRUE,s/US-NC,America/New_York,eng,480i
@@ -26454,7 +26480,7 @@ NorthwestAccessTVChannel1089.us,SD,SD,,TRUE,s/US-VT,America/New_York,eng,480i
 NorthWestTV.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i
 NORTVAntofagasta.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 NorTVCanal.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
-Nortvision.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+Nortvision.ec,SD,SD,,TRUE,ct/ECTUA,America/Guayaquil,spa,480i
 Nosey.us,KICUTV,KICU-TV,,FALSE,ct/USSJC,America/La_Paz,eng,480i
 Nosey.us,KMAXTV,KMAX-TV,,FALSE,ct/USSAC,America/Los_Angeles,eng,480i
 Nosey.us,KMSB,KMSB,,FALSE,ct/USTUZ,America/Phoenix,eng,480i
@@ -26959,7 +26985,7 @@ NuevoMundoTV.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 NuevoSigloTV.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 NuevoTiempo.br,SD,SD,,TRUE,r/HISPAM,America/Sao_Paulo,spa,480i
 NuevoTiempoTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-NukaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+NukaTV.ec,SD,SD,,TRUE,ct/ECSAI,America/Guayaquil,spa,480i
 Number1Ask.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 Number1Damar.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 Number1Dance.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
@@ -27042,6 +27068,7 @@ OasisRTV.pe,SD,SD,,TRUE,c/PE,America/Tegucigalpa,spa,480i
 OasisTelevision.ve,SD,SD,,TRUE,c/VE,Europe/Madrid,spa,480i
 OasisTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 OasisTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
+OBBTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,480p
 OBECTV1.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 ObediraTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 Obektiv59.ru,SD,SD,,TRUE,s/RU-PER,Asia/Yekaterinburg,rus,576i
@@ -27292,7 +27319,7 @@ OndambientalTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 OndaMezquita.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 OndaNovaraTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 OndaRadio.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
-OndasQuevedenasTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+OndasQuevedenasTV.ec,SD,SD,,TRUE,ct/ECQVD,America/Guayaquil,spa,480i
 OndaTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 OndaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 OndaTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
@@ -27346,6 +27373,7 @@ OnePiece.us,US,US,,TRUE,c/US,America/New_York,jap,720p
 OnePlanet.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 OneRadioTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 OneScreen.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl,480i
+OneSoccer.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080p
 OneSports.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng;fil,480i
 OneSportsPlus.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng,480i
 OneTelevision.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
@@ -27487,6 +27515,7 @@ OppnaKanalenKronoberg.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 OppnaKanalenNarke.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 OppnaKanalenSkovde.se,HD,HD,,TRUE,ct/SESKV,Europe/Stockholm,swe,720p
 OppnaKanalenStockholm.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
+OptiradioFM.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 OptusSport1.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
 OptusSport10.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
 OptusSport11.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
@@ -28980,6 +29009,7 @@ PeerTVSudtirol.it,SD,SD,,TRUE,r/EU;c/IT;s/IT-32,Europe/Rome,deu,576i
 PEGTVEducationChannel.us,SD,SD,,TRUE,ct/USRT7,America/New_York,eng,480i
 PEGTVGovernmentChannel.us,SD,SD,,TRUE,ct/USRT7,America/New_York,eng,480i
 PEGTVPublicChannel.us,SD,SD,,TRUE,ct/USRT7,America/New_York,eng,480i
+Pele.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 PelisyPopcorn.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 PellaTV.gr,SD,SD,,TRUE,ct/GRGAK,Europe/Athens,ell,576i
 PemptousiaTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
@@ -29042,6 +29072,7 @@ Pershyiavtomobilnyi.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 PershyiZahidnyi.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 Persiana1.fr,SD,SD,,TRUE,c/IR,Europe/Paris,fas,576i
 PersianaBillboard.fr,SD,SD,,TRUE,c/IR,Europe/Paris,fas,576i
+PersianaChina.fr,SD,SD,,TRUE,c/IR,Europe/Paris,far;zho,576i
 PersianaCinema.fr,SD,SD,,TRUE,c/IR,Europe/Paris,fas,576i
 PersianaClassic.fr,SD,SD,,TRUE,c/IR,Europe/Paris,fas,576i
 PersianaComedy.fr,SD,SD,,TRUE,c/IR,Europe/Paris,fas,576i
@@ -29203,6 +29234,7 @@ PierceCountyTV.us,SD,SD,,TRUE,ct/USYLA,America/New_York,eng,480i
 PiestanyTV.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
 Pigoo.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 PijarTV.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
+PIK.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,rus;eng,576i
 Pikaboo.rs,HD,HD,,FALSE,c/HR;c/RS;c/BA;c/MK;c/SI,Europe/Belgrade,hrv;slv;srp;mkd;sqi,1080i
 Pikaboo.rs,SD,SD,,TRUE,c/HR;c/RS;c/BA;c/MK;c/SI,Europe/Belgrade,hrv;slv;srp;mkd;sqi,576i
 PIKTV.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
@@ -30147,9 +30179,9 @@ POPTV.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
 PopTV.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 PopularScience.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 PopularTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
-PopularTVCantabria.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+PopularTVCantabria.es,SD,SD,,TRUE,s/ES-CB,Europe/Madrid,spa,576i
 PopularTVMelilla.es,SD,SD,,TRUE,c/ES,Africa/Ceuta,spa,576i
-PopularTVMurcia.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+PopularTVMurcia.es,SD,SD,,TRUE,s/ES-MC,Europe/Madrid,spa,576i
 PopUp.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 PopuTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 POPWorldTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
@@ -30565,10 +30597,10 @@ PTV4.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng,480i
 PTV8.tc,SD,SD,,TRUE,c/TC,America/Grand_Turk,eng,480i
 PTVAlmeria.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 PTVBolan.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
-PTVCordoba.es,SD,SD,,TRUE,ct/ESODB,America/Argentina/Cordoba,spa,576i
+PTVCordoba.es,SD,SD,,TRUE,ct/ESODB,Europe/Madrid,spa,576i
 PTVGlobal.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
 PTVGOV.us,SD,SD,,TRUE,ct/USPVC,America/New_York,eng,480i
-PTVGranada.es,SD,SD,,TRUE,ct/ESGRX,America/Managua,spa,576i
+PTVGranada.es,SD,SD,,TRUE,ct/ESGRX,Europe/Madrid,spa,576i
 PTVHome.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
 PTVLinares.es,SD,SD,,TRUE,ct/ESJAE,Europe/Madrid,spa,576i
 PTVMalaga.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
@@ -30634,7 +30666,6 @@ PUNKTumFernsehen.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 Punt3.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 PuntaCanaTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 PuntlandTV.so,SD,SD,,TRUE,c/SO,Africa/Mogadishu,som,576i
-PuntoRojoRadio.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 PuntoTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576p
 PuntoTVDigital40.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576i
 PuranoticiaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
@@ -30650,7 +30681,7 @@ PurpleTV.us,WBWPLD,WBWP-LD,,FALSE,ct/USPBI,America/New_York,eng,720p
 PursuitChannel.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 PursuitChannel.us,WTBLLD,WTBL-LD,,FALSE,s/US-MS,America/New_York,eng,480i
 PursuitUP.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-PuruwaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+PuruwaTV.ec,SD,SD,,TRUE,ct/ECRBA,America/Guayaquil,spa,480i
 PuthiyaThalaimurai.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 PuthiyaThalaimuraiExpress.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 PuthuyugamTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
@@ -30754,6 +30785,7 @@ QuangNinhTV1.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 QuangNinhTV3.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 QuangTriTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 QuanticaTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,240p
+Quantum.sv,HD,HD,,TRUE,c/SV,America/El_Salvador,spa,1080p
 QuantumTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576p
 QuartoCanaleFlegreo.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 QuassarTV.pe,SD,SD,,TRUE,ct/PEHUZ,America/Lima,spa,480i
@@ -31101,15 +31133,20 @@ RadioAktual.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
 RadioAlbaladTV.ps,SD,SD,,TRUE,c/PS,Asia/Gaza,ara,576i
 RadioAlegria985FM.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 RadioAlkulTV.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,ara,576i
+RadioAmericaEstereoGuayaquil.ec,SD,SD,,TRUE,ct/ECGYE,America/Guayaquil,spa,480i
+RadioAmericaEstereoIbarra.ec,SD,SD,,TRUE,ct/ECIBA,America/Guayaquil,spa,480i
+RadioAmericaEstereoQuito.ec,SD,SD,,TRUE,ct/ECUIO,America/Guayaquil,spa,480i
+RadioAmericaEstereoTulcan.ec,SD,SD,,TRUE,ct/ECTUA,America/Guayaquil,spa,480i
 RadioAmericaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RadioAncoaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioAncon.pa,SD,SD,,TRUE,c/PA,America/Panama,spa,480i
+RadioAntenaUnoCuenca.ec,SD,SD,,TRUE,ct/ECCUE,America/Guayaquil,spa,480i
 RadioAreguaTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 RadioArmoniaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioBirikinaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RadioBocairentTV.es,SD,SD,,TRUE,ct/ESBOI,Europe/Madrid,spa;cat,576i
 RadioBohemiaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-RadioBonita1067.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+RadioBonita1067FMLaMana.ec,SD,SD,,TRUE,ct/ECLAM,America/Guayaquil,spa,480i
 RadioBremenFernsehen.de,HD,HD,,FALSE,c/DE,Europe/Berlin,deu,1080i
 RadioBremenFernsehen.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 RadioBrunoTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -31153,17 +31190,19 @@ RadioEdelweiss.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioElPueblo.pe,SD,SD,,TRUE,s/PE-AYA,America/Lima,spa,480i
 RadioElSembrador.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RadioEpistrofi.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
+RadioEXA925FMQuito.ec,SD,SD,,TRUE,ct/ECUIO,America/Guayaquil,spa,720p
 RadioExtremixTV.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
 RadioFannJordanCityView.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
 RadioFannJordanControlStudio.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
 RadioFannJordanStudio.jo,SD,SD,,TRUE,c/JO,Asia/Amman,ara,576i
 RadioFantasiaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-RadioFantastica989FM.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+RadioFantastica989FMTulcan.ec,SD,SD,,TRUE,ct/ECTUA,America/Guayaquil,spa,480i
 RadioFardaTV.us,SD,SD,,TRUE,c/US,America/New_York,fas,480i
 RadioFavorita.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioFiessta.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioFiestadeMilagrosTV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,576i
 RadioFMDance.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
+RadioFMMundoQuito.ec,SD,SD,,TRUE,ct/ECUIO,America/Guayaquil,spa,480i
 RadioFMTrujui.ar,SD,SD,,TRUE,s/AR-B,America/Argentina/Buenos_Aires,spa,576i
 Radiofreccia.it,HD,HD,,FALSE,c/IT,Europe/Rome,ita,1080i
 Radiofreccia.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -31194,7 +31233,9 @@ RadioKarolinaTV.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 RadioKawsachunCoca.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 RadioKitaTV.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 RadioKollasuyo.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
+RadioLaKalle969FMBogota.co,SD,SD,,TRUE,ct/COBOG,America/Bogota,spa,480i
 RadioLaMega973FM.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
+RadioLaNueva977FMTulcan.ec,SD,SD,,TRUE,ct/ECTUA,America/Guayaquil,spa,480i
 RadioLaOriginalTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 RadioLaSabrosura.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RadioLaSenal.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
@@ -31220,7 +31261,7 @@ RadioMoldovaTineret.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
 RadioMontBlanc.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 RadioMonteCarloTV.it,HD,HD,,FALSE,c/IT,Europe/Rome,ita,1080i
 RadioMonteCarloTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
-RadioMonumentalTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+RadioMonumental1510AMQuito.ec,SD,SD,,TRUE,ct/ECUIO,America/Guayaquil,spa,480i
 RadioMusicaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RadioNacional.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 RadioNacionaldelParaguay.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
@@ -31246,6 +31287,7 @@ RadioPopularTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RadioPROS.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
 RadioPudahuel.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 RadioPuertoTV.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,480i
+RadioPuntoRojo897FMGuayaquil.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 RadioPykasuTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 RadioQ.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RadioRadioTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -31255,7 +31297,7 @@ RadioRealpolitik.ar,SD,SD,,TRUE,ct/ARLPG,America/Argentina/Buenos_Aires,spa,576i
 RadioReformaSeOye.pa,SD,SD,,TRUE,c/PA,America/Panama,spa,480i
 RadioRitmoFM.cl,SD,SD,,TRUE,c/CL,America/El_Salvador,spa,480i
 RadioRivadaviaAM630.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
-RadioRocafuerteTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+RadioRocafuerteTV.ec,SD,SD,,TRUE,s/EC-M,America/Guayaquil,spa,480i
 RadioRoma.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RadioRomaNews.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RadioRomania3Net.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
@@ -31701,6 +31743,7 @@ RealEstateTV.tc,SD,SD,,TRUE,c/TC,America/Grand_Turk,eng,576i
 RealExtreme.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RealFamilies.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
 RealFamilies.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+RealitateaPlus.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 RealitateaPlus.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 RealitateaSportiva.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 RealitateaStar.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
@@ -31720,7 +31763,7 @@ Really.ie,SD,SD,,TRUE,c/IE,Europe/Dublin,eng,576i
 Really.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 RealMadridTV.es,HD,HD,,FALSE,c/ES,Europe/Madrid,spa,1080i
 RealMadridTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
-RealMadridTVEnglish.es,HD,HD,,FALSE,c/ES,Europe/Madrid,spa,1080i
+RealMadridTVEnglish.es,HD,HD,,FALSE,c/ES,Europe/Madrid,eng,1080i
 RealMadridTVEnglish.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
 RealMusicTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 RealNewsKerala.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
@@ -31901,6 +31944,7 @@ ReelzFamousInfamous.us,HD,HD,,TRUE,c/US,America/New_York,eng,1080p
 ReflejosTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 RefletsdAfriqueTV.cm,SD,SD,,TRUE,c/CM,Africa/Douala,eng,576i
 RefletTV.ci,SD,SD,,TRUE,r/AFR;c/CI,Africa/Abidjan,fra,576i
+RefondationTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 ReformaTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 ReformaTVOrotina.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,576i
 Reformed21.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
@@ -32870,7 +32914,7 @@ RTRPlaneta.ru,Europe,Europe,,FALSE,r/EUR,Europe/Moscow,rus,576i
 RTRPlaneta.ru,US,US,,FALSE,c/US,America/New_York,eng,480i
 RTRSplus.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,srp,576i
 RTRSTV.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,srp,576i
-RTRTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+RTRTV.ec,SD,SD,,TRUE,ct/ECLTR,America/Guayaquil,spa,480i
 RTS.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 RTS1.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,fra,576i
 RTS1.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
@@ -33014,7 +33058,7 @@ RTVLOVE.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTVLukavac.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,bos,576i
 RTVMaastricht.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTVMaglaj.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,bos,576i
-RTVManilva.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+RTVManilva.es,SD,SD,,TRUE,ct/ESMQF,Europe/Madrid,spa,576i
 RTVMech.be,HD,HD,,FALSE,c/BE,Europe/Brussels,nld,1080i
 RTVMech.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
 RTVMeppel.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
@@ -33222,6 +33266,7 @@ SaarlandFernsehen1.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 SaarlandFernsehen2.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 SabalanTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,576i
 SabanetaTV.do,SD,SD,,TRUE,s/DO-26,America/Santo_Domingo,spa,480i
+SabanTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,720p
 SABC1.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 SABC2.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 SABC3.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
@@ -33354,7 +33399,7 @@ SaliraTV.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 Salsa106TV.pa,SD,SD,,TRUE,c/PA,America/Panama,spa,480i
 SalsaGordaTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 SalsaLatinaFM.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
-SalTelevision.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+SalTelevisionCadiz.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 Salto1.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 Salto2.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 Salto4.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
@@ -33916,7 +33961,6 @@ SenalU.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SenalUrbana.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SenalVilletaDulce.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 SenatDirect.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
-SenateofRomania.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 SenateTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SenatoTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 SenderNeuJerusalem.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
@@ -34495,6 +34539,7 @@ SiminnSport.is,SD,SD,,TRUE,c/IS,Atlantic/Reykjavik,isl,576i
 SiminnSport2.is,SD,SD,,TRUE,c/IS,Atlantic/Reykjavik,isl,576i
 Simon.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr;rus,576i
 Simpang5TV.id,SD,SD,,TRUE,ct/IDSRG,Asia/Jakarta,ind,576i
+SimplementeCieloTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 SimsalabimSabrina.us,Germany,Germany,,TRUE,c/DE,Europe/Berlin,deu,576i
 SindaTV.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 SindhTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
@@ -35234,6 +35279,7 @@ Smotrim100Klassika.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Smotrim100Lyubov.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Smotrim100Muzhskoe.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Smotrim100Prazdnik.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
+Smotrim100Serial.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Smotrim100Talkshow.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 SmotrimChestnyyDetektiv.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 SMOTV.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,480i
@@ -35359,7 +35405,7 @@ SoniderosTV.us,SD,SD,,TRUE,c/US;c/MX,America/New_York,spa,480i
 SonLatino.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 SonLaTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 SonnenklarTV.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
-SonoOndaTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+SonoOndaTV.ec,SD,SD,,TRUE,ct/ECPVO,America/Guayaquil,spa,480i
 Sonovision.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 SonPopular.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 SonseeTV1.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,cmn,480i
@@ -35499,7 +35545,7 @@ SouthParkColeccionCartman.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,7
 SouthParkColeccionKenny.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,720p
 SouthParkColeccionKyle.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,720p
 SouthParkColeccionStan.us,LatAm,LatAm,,TRUE,r/LATAM,America/Los_Angeles,spa,720p
-SouthParkEnFrancais.us,CA,CA,,TRUE,c/CA,America/Toronto,eng,720p
+SouthParkEnFrancais.us,CA,CA,,TRUE,c/CA,America/Toronto,fra,720p
 SouthParkIntotheStars.se,DK,DK,,FALSE,c/DK,Europe/Copenhagen,eng;dan,720p
 SouthParkIntotheStars.se,NO,NO,,FALSE,c/NO,Europe/Oslo,eng;nor,720p
 SouthParkIntotheStars.se,SE,SE,,TRUE,c/SE,Europe/Stockholm,eng;swe,720p
@@ -36296,8 +36342,8 @@ StarzEncoreClassic.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 StarzEncoreClassic.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
 StarzEncoreFamily.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 StarzEncoreFamily.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
-StarzEncoreSpanish.us,East,East,,TRUE,c/US,America/New_York,eng,480i
-StarzEncoreSpanish.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
+StarzEncoreSpanish.us,East,East,,TRUE,c/US,America/New_York,spa,480i
+StarzEncoreSpanish.us,West,West,,FALSE,c/US,America/Los_Angeles,spa,480i
 StarzEncoreSuspense.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 StarzEncoreSuspense.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
 StarzEncoreWesterns.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
@@ -36429,7 +36475,7 @@ StingrayRetroLatino.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 StingrayRiddim.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 StingrayRock.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 StingrayRockAlternative.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
-StingrayRockenEspanol.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+StingrayRockenEspanol.ca,SD,SD,,TRUE,c/CA,America/Toronto,spa,480i
 StingrayRomanceLatino.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 StingraySmoothJazz.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 StingraySmoothJazzChristmas.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
@@ -36891,6 +36937,7 @@ SuperChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 SuperChannel12.mx,SD,SD,,TRUE,c/MX,America/Matamoros,spa,480i
 SuperChannelFuse.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 SuperChannelHeartHome.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+SuperChannelQuest.ca,HD,HD,,TRUE,c/CA,America/Edmonton,eng,1080i
 SuperChannelVault.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 SuperClassicsTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SuperDigitalTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
@@ -37025,6 +37072,7 @@ SuroyoTV.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,syr,576i
 SurPeru.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 SurpriseTV.us,SD,SD,,TRUE,ct/USURS,America/New_York,eng;spa,480i
 SurprizeTV.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
+SurSagarTV.ca,HD,HD,,TRUE,ct/CATOR,America/Toronto,pan,1080i
 SURTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 SURTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 SurTv.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -37258,7 +37306,7 @@ TABIChannel.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 TabiiSpor6.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 TABTrackside1.nz,SD,SD,,TRUE,c/NZ,Pacific/Auckland,eng,576i
 TABTrackside2.nz,SD,SD,,TRUE,c/NZ,Pacific/Auckland,eng,576i
-Tac12.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
+Tac12CampdeTarragona.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
 TacanaTV.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,576i
 TachikawaSeibuenKeirinChannel.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 TACMChannel191.us,SD,SD,,TRUE,ct/USTVC,America/Detroit,eng,480i
@@ -37323,6 +37371,7 @@ TamilanTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 TamilCinemaClub.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 TamilEntertainmentTelevision.ca,HD,HD,,TRUE,c/CA,America/Toronto,tam,1080i
 TamilJanam.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
+TamilOne.ca,HD,HD,,TRUE,c/CA,America/Toronto,tam,1080i
 TamilVisionTV.ca,SD,SD,,TRUE,c/CA;c/IN,America/Toronto,tam,480i
 TammaTV.lr,SD,SD,,TRUE,c/LR,Africa/Monrovia,eng,576i
 TAMTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
@@ -37354,6 +37403,7 @@ TAPTVChannel23.us,SD,SD,,TRUE,ct/USLPC,America/New_York,eng,480i
 TAPTVChannel24.us,SD,SD,,TRUE,ct/USLPC,America/New_York,eng,480i
 TAPTVChannel25.us,SD,SD,,TRUE,ct/USLPC,America/New_York,eng,480i
 Tarab.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
+TarafTV.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 TarafTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 TarangMusic.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ori,576i
 TarangTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ori,576i
@@ -37679,7 +37729,7 @@ TeenNick.us,Germany,Germany,,FALSE,c/DE,Europe/Berlin,deu,576i
 TeenNick.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 TeenNickArabia.ae,SD,SD,,TRUE,r/MENA,Asia/Dubai,ara,576i
 TeenNickLatinAmerica.us,SD,SD,,TRUE,r/LATAM,America/New_York,spa;eng,480i
-TEF.es,SD,SD,,TRUE,s/ES-IB,Europe/Madrid,cat;spa,576i
+TEFEivissaiFormentera.es,SD,SD,,TRUE,s/ES-IB,Europe/Madrid,cat;spa,576i
 TEFROREVChaine48.ht,SD,SD,,TRUE,c/HT,America/Port-au-Prince,fra;hat,576i
 TegarTVJogja.id,SD,SD,,TRUE,s/ID-YO,Asia/Jakarta,ind,576i
 TegarTVLampung.id,SD,SD,,TRUE,ct/IDTKG,Asia/Jakarta,ind,576i
@@ -37713,8 +37763,8 @@ TELE5Austria.at,HD,HD,,FALSE,c/AT,Europe/Vienna,deu;eng,1080i
 TELE5Austria.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu;eng,576i
 TELE6.bo,SD,SD,,TRUE,c/BO;c/PE;c/AR;c/BR;c/UY;c/MX,America/La_Paz,spa,480i
 Tele7.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
-Tele7.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
 Tele7ABCHD.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
+Tele7Bizkaia.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
 Tele7music.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 TeleA.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TeleAbruzzo.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -37743,7 +37793,7 @@ TeleangolRadio.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 TeleAntillas.do,HD,HD,,FALSE,c/DO,America/Santo_Domingo,spa,1080p
 TeleAntillas.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 TeleAntilles.fr,SD,SD,,TRUE,c/FR;c/GP;c/MQ;c/GF;c/HT,Europe/Paris,fra,576i
-Teleantioquia.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+Teleantioquia.co,SD,SD,,TRUE,s/CO-ANT,America/Bogota,spa,480i
 Teleantioquia2.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 TeleantioquiaGo.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 TeleantioquiaPlus.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
@@ -37922,8 +37972,8 @@ Telelombardia.it,SD,SD,,TRUE,c/CH;c/IT,Europe/Rome,ita,576i
 TeleLouange.ht,SD,SD,,TRUE,c/HT,America/Port-au-Prince,fra;hat,480i
 TeleM.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
 TeleM1.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,deu,576i
-Telemadrid.es,HD,HD,,FALSE,c/ES,Europe/Madrid,spa,1080i
-Telemadrid.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+Telemadrid.es,HD,HD,,FALSE,s/ES-MD,Europe/Madrid,spa,1080i
+Telemadrid.es,SD,SD,,TRUE,s/ES-MD,Europe/Madrid,spa,576i
 TelemadridINT.es,HD,HD,,FALSE,c/ES,Europe/Madrid,spa,1080i
 TelemadridINT.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 TeleMag.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
@@ -37934,7 +37984,7 @@ Telemante.yt,SD,SD,,TRUE,c/YT,Indian/Mayotte,fra;swb,576i
 Telemantova.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Telemar.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 TeleMar.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,576i
-Telemar.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+Telemar.ec,SD,SD,,TRUE,ct/ECESM,America/Guayaquil,spa,480i
 TelemarCampeche.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 TeleMarcovia.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,576i
 TelemarHD.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,576i
@@ -37954,7 +38004,7 @@ Telemayabeque.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,480i
 TeleMB.be,HD,HD,,FALSE,c/BE,Europe/Brussels,fra,1080i
 TeleMB.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
 TeleMBotosani.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
-Telemedellin.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
+Telemedellin.co,SD,SD,,TRUE,ct/COMDE,America/Bogota,spa,480i
 Telemedia.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 TelemedioDigitalTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
 TelemediosCanal8.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576i
@@ -37969,22 +38019,22 @@ Telemicro.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 TelemicroInternacional.do,SD,SD,,TRUE,r/HISPAM,America/Santo_Domingo,spa,480i
 TeleMilagro.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 Telemilenio.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
-Telemino.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa;glg,576i
+Telemino.es,SD,SD,,TRUE,s/ES-OR,Europe/Madrid,spa;glg,576i
 TeleMistretta.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TeleMix.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 TeleMIX.us,SD,SD,,TRUE,c/US;c/HT,America/New_York,fra,480i
-TeleMocoaCanal10.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
+TeleMocoaCanal10.co,SD,SD,,TRUE,s/CO-PUT,America/Bogota,spa,576i
 TeleModa.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TeleMoldovaPlus.ro,SD,SD,,TRUE,c/RO;c/MD,Europe/Bucharest,ron,576i
 Telemolise.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Telemontecarlo.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 teleMonteneve.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Telemotril.es,SD,SD,,TRUE,ct/ESGRX,America/Managua,spa,576i
-Telemundo.us,East,East,,TRUE,c/US,America/New_York,eng,480i
-Telemundo.us,EastHD,East HD,,FALSE,c/US,America/New_York,eng,1080p
+Telemundo.us,East,East,,TRUE,c/US,America/New_York,spa,480i
+Telemundo.us,EastHD,East HD,,FALSE,c/US,America/New_York,spa,1080p
 Telemundo.us,K09YZD,K09YZ-D,,FALSE,ct/USCRP,America/Chicago,spa,720p
 Telemundo.us,K22JAD,K22JA-D,,FALSE,ct/USCRP,America/Chicago,spa,720p
-Telemundo.us,K29HBD,K29HB-D,,FALSE,ct/USCVN,America/Denver,eng,1080i
+Telemundo.us,K29HBD,K29HB-D,,FALSE,ct/USCVN,America/Denver,spa,1080i
 Telemundo.us,K31KKD,K31KK-D,,FALSE,ct/USCRP,America/Chicago,spa,720p
 Telemundo.us,K41IDD,K41ID-D,,FALSE,ct/USLMT,America/Los_Angeles,spa,480i
 Telemundo.us,KBLR,KBLR,,FALSE,s/US-NV,America/New_York,spa,1080i
@@ -37998,7 +38048,7 @@ Telemundo.us,KECYTV,KECY-TV,,FALSE,ct/USECO,America/Phoenix,spa,1080i
 Telemundo.us,KEGWCD,KEGW-CD,,FALSE,ct/USSLG,America/New_York,spa,480i
 Telemundo.us,KEJTCD,KEJT-CD,,FALSE,ct/USSLC,America/Denver,spa,1080p
 Telemundo.us,KESELD,KESE-LD,,FALSE,ct/USYUM,America/Phoenix,spa,480i
-Telemundo.us,KESQTV,KESQ-TV,,FALSE,ct/USPSP,America/Los_Angeles,eng,480i
+Telemundo.us,KESQTV,KESQ-TV,,FALSE,ct/USPSP,America/Los_Angeles,spa,480i
 Telemundo.us,KEYETV,KEYE-TV,,FALSE,ct/USAUS,America/Chicago,spa,1080i
 Telemundo.us,KEYU,KEYU,,FALSE,ct/USRGP,America/New_York,spa,1080i
 Telemundo.us,KFBILD,KFBI-LD,,FALSE,ct/USMFR,America/Los_Angeles,spa,1080i
@@ -38016,12 +38066,12 @@ Telemundo.us,KKFXCD,KKFX-CD,,FALSE,ct/USCSL,America/Santiago,spa,1080i
 Telemundo.us,KKJB,KKJB,,FALSE,ct/USBOI,America/Boise,spa,720p
 Telemundo.us,KKYKCD,KKYK-CD,,FALSE,ct/USLIT,America/Chicago,spa,1080i
 Telemundo.us,KLTV,KLTV,,FALSE,ct/USTYR,America/Chicago,spa,1080i
-Telemundo.us,KMHC,KMHC,,FALSE,ct/USDEN,America/Denver,eng,480i
+Telemundo.us,KMHC,KMHC,,FALSE,ct/USDEN,America/Denver,spa,480i
 Telemundo.us,KMJFLD,KMJF-LD,,FALSE,ct/USOLU,America/New_York,spa,720p
 Telemundo.us,KMLFLD,KMLF-LD,,FALSE,ct/USGRI,America/Chicago,spa,720p
 Telemundo.us,KMUMCD,KMUM-CD,,FALSE,ct/USSAC,America/Los_Angeles,spa,1080i
 Telemundo.us,KMUVLD,KMUV-LD,,FALSE,ct/USMY3,America/Los_Angeles,spa,480i
-Telemundo.us,KNSD,KNSD,,FALSE,ct/USSAN,America/Los_Angeles,eng,1080i
+Telemundo.us,KNSD,KNSD,,FALSE,ct/USSAN,America/Los_Angeles,spa,1080i
 Telemundo.us,KNSO,KNSO,,FALSE,ct/USCVS,America/Denver,spa,1080i
 Telemundo.us,KNTV,KNTV,,FALSE,ct/USSJC,America/La_Paz,spa,1080i
 Telemundo.us,KNVN,KNVN,,FALSE,ct/USCIC,America/Los_Angeles,spa,720p
@@ -38033,27 +38083,27 @@ Telemundo.us,KSNC,KSNC,,FALSE,ct/USGBD,America/New_York,spa,1080i
 Telemundo.us,KSNG,KSNG,,FALSE,ct/USGCK,America/Chicago,spa,1080i
 Telemundo.us,KSNK,KSNK,,FALSE,ct/USMCK,America/Chicago,spa,1080i
 Telemundo.us,KSNW,KSNW,,FALSE,ct/USICT,America/Chicago,spa,1080i
-Telemundo.us,KSPXTV,KSPX-TV,,FALSE,ct/USSAC,America/Los_Angeles,eng,720p
+Telemundo.us,KSPXTV,KSPX-TV,,FALSE,ct/USSAC,America/Los_Angeles,spa,720p
 Telemundo.us,KSTS,KSTS,,FALSE,ct/USSJC,America/La_Paz,spa,1080i
 Telemundo.us,KSWOTV,KSWO-TV,,FALSE,ct/USLAW,America/Chicago,spa,1080i
-Telemundo.us,KSWX,KSWX,,FALSE,ct/USDUC,America/New_York,eng,480i
+Telemundo.us,KSWX,KSWX,,FALSE,ct/USDUC,America/New_York,spa,480i
 Telemundo.us,KTABTV,KTAB-TV,,FALSE,ct/USABI,America/Chicago,spa,1080i
 Telemundo.us,KTAZ,KTAZ,,FALSE,ct/USPHX,America/Phoenix,spa,1080i
-Telemundo.us,KTDO,KTDO,,FALSE,ct/USLRU,America/Denver,eng,1080i
-Telemundo.us,KTELCD,KTEL-CD,,FALSE,ct/USABQ,America/Denver,eng,480i
-Telemundo.us,KTELTV,KTEL-TV,,FALSE,ct/USCNM,America/Denver,eng,480i
+Telemundo.us,KTDO,KTDO,,FALSE,ct/USLRU,America/Denver,spa,1080i
+Telemundo.us,KTELCD,KTEL-CD,,FALSE,ct/USABQ,America/Denver,spa,480i
+Telemundo.us,KTELTV,KTEL-TV,,FALSE,ct/USCNM,America/Denver,spa,480i
 Telemundo.us,KTLELD,KTLE-LD,,FALSE,ct/USOSD,Europe/Kyiv,spa,1080i
 Telemundo.us,KTLM,KTLM,,FALSE,ct/USRGC,America/New_York,spa,1080i
 Telemundo.us,KTLOLD,KTLO-LD,,FALSE,ct/USCOS,America/Denver,spa,480i
-Telemundo.us,KTMD,KTMD,,FALSE,ct/USGLS,America/Chicago,eng,1080i
+Telemundo.us,KTMD,KTMD,,FALSE,ct/USGLS,America/Chicago,spa,1080i
 Telemundo.us,KTMW,KTMW,,FALSE,ct/USSLC,America/Denver,spa,1080i
 Telemundo.us,KTRE,KTRE,,FALSE,ct/USLFK,America/Chicago,spa,480i
 Telemundo.us,KTUZTV,KTUZ-TV,,FALSE,ct/USSNL,America/Chicago,spa,1080i
-Telemundo.us,KTVZ,KTVZ,,FALSE,ct/USBZO,America/Los_Angeles,eng,480i
+Telemundo.us,KTVZ,KTVZ,,FALSE,ct/USBZO,America/Los_Angeles,spa,480i
 Telemundo.us,KUANLD,KUAN-LD,,FALSE,ct/USQPW,America/New_York,spa,1080i
-Telemundo.us,KUASTV,KUAS-TV,,FALSE,ct/USTUZ,America/Phoenix,eng,1080i
+Telemundo.us,KUASTV,KUAS-TV,,FALSE,ct/USTUZ,America/Phoenix,spa,1080i
 Telemundo.us,KULXCD,KULX-CD,,FALSE,ct/USOGD,America/Denver,spa,1080i
-Telemundo.us,KUNALD,KUNA-LD,,FALSE,ct/USPMD,America/New_York,eng,480i
+Telemundo.us,KUNALD,KUNA-LD,,FALSE,ct/USPMD,America/New_York,spa,480i
 Telemundo.us,KVCT,KVCT,,FALSE,ct/USVCT,America/Argentina/Cordoba,spa,720p
 Telemundo.us,KVDA,KVDA,,FALSE,ct/USSAT,America/Santiago,spa,1080i
 Telemundo.us,KVEA,KVEA,,FALSE,ct/USCZE,America/New_York,spa,1080i
@@ -38062,45 +38112,45 @@ Telemundo.us,KWTXTV,KWTX-TV,,FALSE,ct/USACT,America/Chicago,spa,720p
 Telemundo.us,KXTQCD,KXTQ-CD,,FALSE,ct/USLBB,America/Chicago,spa,720p
 Telemundo.us,KXTXTV,KXTX-TV,,FALSE,ct/USDAL,America/Chicago,spa,1080i
 Telemundo.us,KZTV,KZTV,,FALSE,ct/USCRP,America/Chicago,spa,480i
-Telemundo.us,W23BZD,W23BZ-D,,FALSE,ct/USCMH,America/New_York,eng,480i
-Telemundo.us,WANF,WANF,,FALSE,ct/USATL,America/New_York,eng,480i
-Telemundo.us,WBQCLD,WBQC-LD,,FALSE,ct/USCVG,America/New_York,eng,1080i
-Telemundo.us,WCAU,WCAU,,FALSE,ct/USPHL,America/New_York,eng,1080i
-Telemundo.us,WDJTTV,WDJT-TV,,FALSE,ct/USMKE,America/Chicago,eng,480i
-Telemundo.us,WDNICD,WDNI-CD,,FALSE,ct/USIND,America/Indiana/Indianapolis,eng,1080i
-Telemundo.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
-Telemundo.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,eng,1080p
-Telemundo.us,WFBNLD,WFBN-LD,,FALSE,ct/USRFD,America/Chicago,eng,1080i
+Telemundo.us,W23BZD,W23BZ-D,,FALSE,ct/USCMH,America/New_York,spa,480i
+Telemundo.us,WANF,WANF,,FALSE,ct/USATL,America/New_York,spa,480i
+Telemundo.us,WBQCLD,WBQC-LD,,FALSE,ct/USCVG,America/New_York,spa,1080i
+Telemundo.us,WCAU,WCAU,,FALSE,ct/USPHL,America/New_York,spa,1080i
+Telemundo.us,WDJTTV,WDJT-TV,,FALSE,ct/USMKE,America/Chicago,spa,480i
+Telemundo.us,WDNICD,WDNI-CD,,FALSE,ct/USIND,America/Indiana/Indianapolis,spa,1080i
+Telemundo.us,West,West,,FALSE,c/US,America/Los_Angeles,spa,480i
+Telemundo.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,spa,1080p
+Telemundo.us,WFBNLD,WFBN-LD,,FALSE,ct/USRFD,America/Chicago,spa,1080i
 Telemundo.us,WFOXTV,WFOX-TV,,FALSE,ct/USJAX,America/New_York,spa,480i
 Telemundo.us,WKAQTV,WKAQ-TV,,FALSE,c/PR,America/Puerto_Rico,spa,1080i
-Telemundo.us,WKTBCD,WKTB-CD,,FALSE,ct/USUXN,America/New_York,eng,1080i
-Telemundo.us,WLIW,WLIW,,FALSE,s/US-NY,America/New_York,eng,1080p
-Telemundo.us,WMBQCD,WMBQ-CD,,FALSE,ct/USNYC,America/New_York,eng,1080p
-Telemundo.us,WMVJCD,WMVJ-CD,,FALSE,ct/USMLB,Australia/Melbourne,eng,1080i
-Telemundo.us,WMYSLD,WMYS-LD,,FALSE,ct/USSBN,America/Indiana/Indianapolis,eng,1080i
-Telemundo.us,WNBC,WNBC,,FALSE,ct/USNYC,America/New_York,eng,1080i
+Telemundo.us,WKTBCD,WKTB-CD,,FALSE,ct/USUXN,America/New_York,spa,1080i
+Telemundo.us,WLIW,WLIW,,FALSE,s/US-NY,America/New_York,spa,1080p
+Telemundo.us,WMBQCD,WMBQ-CD,,FALSE,ct/USNYC,America/New_York,spa,1080p
+Telemundo.us,WMVJCD,WMVJ-CD,,FALSE,ct/USMLB,Australia/Melbourne,spa,1080i
+Telemundo.us,WMYSLD,WMYS-LD,,FALSE,ct/USSBN,America/Indiana/Indianapolis,spa,1080i
+Telemundo.us,WNBC,WNBC,,FALSE,ct/USNYC,America/New_York,spa,1080i
 Telemundo.us,WNEU,WNEU,,FALSE,ct/USMRM,America/New_York,spa,1080i
-Telemundo.us,WNJU,WNJU,,FALSE,ct/USLDJ,America/New_York,eng,1080i
-Telemundo.us,WODKLD,WODK-LD,,FALSE,ct/USSPI,America/Chicago,eng,1080i
-Telemundo.us,WRAZ,WRAZ,,FALSE,ct/USRAG,America/New_York,eng,480i
-Telemundo.us,WRCTV,WRC-TV,,FALSE,ct/USWAS,America/New_York,eng,480i
-Telemundo.us,WRDELD,WRDE-LD,,FALSE,ct/USSBY,America/New_York,eng,1080i
-Telemundo.us,WRDQ,WRDQ,,FALSE,ct/USORL,America/New_York,eng,480i
-Telemundo.us,WRIWCD,WRIW-CD,,FALSE,ct/USPVD,America/New_York,eng,480i
+Telemundo.us,WNJU,WNJU,,FALSE,ct/USLDJ,America/New_York,spa,1080i
+Telemundo.us,WODKLD,WODK-LD,,FALSE,ct/USSPI,America/Chicago,spa,1080i
+Telemundo.us,WRAZ,WRAZ,,FALSE,ct/USRAG,America/New_York,spa,480i
+Telemundo.us,WRCTV,WRC-TV,,FALSE,ct/USWAS,America/New_York,spa,480i
+Telemundo.us,WRDELD,WRDE-LD,,FALSE,ct/USSBY,America/New_York,spa,1080i
+Telemundo.us,WRDQ,WRDQ,,FALSE,ct/USORL,America/New_York,spa,480i
+Telemundo.us,WRIWCD,WRIW-CD,,FALSE,ct/USPVD,America/New_York,spa,480i
 Telemundo.us,WRMDCD,WRMD-CD,,FALSE,ct/USTPA,America/New_York,spa,1080i
-Telemundo.us,WRTDCD,WRTD-CD,,FALSE,ct/USTCL,America/Chicago,eng,480i
-Telemundo.us,WSBETV,WSBE-TV,,FALSE,ct/USPVD,America/New_York,eng,480i
-Telemundo.us,WSCV,WSCV,,FALSE,ct/USFLL,America/New_York,eng,480i
+Telemundo.us,WRTDCD,WRTD-CD,,FALSE,ct/USTCL,America/Chicago,spa,480i
+Telemundo.us,WSBETV,WSBE-TV,,FALSE,ct/USPVD,America/New_York,spa,480i
+Telemundo.us,WSCV,WSCV,,FALSE,ct/USFLL,America/New_York,spa,480i
 Telemundo.us,WSNSTV,WSNS-TV,,FALSE,ct/USCHI,America/Chicago,spa,1080i
-Telemundo.us,WSOCTV,WSOC-TV,,FALSE,ct/USCLT,America/New_York,eng,1080i
-Telemundo.us,WTMHLD,WTMH-LD,,FALSE,ct/USMCN,America/New_York,eng,1080p
+Telemundo.us,WSOCTV,WSOC-TV,,FALSE,ct/USCLT,America/New_York,spa,1080i
+Telemundo.us,WTMHLD,WTMH-LD,,FALSE,ct/USMCN,America/New_York,spa,1080p
 Telemundo.us,WTMOCD,WTMO-CD,,FALSE,ct/USORL,America/New_York,spa,1080i
-Telemundo.us,WWDTCD,WWDT-CD,,FALSE,ct/USAPF,America/New_York,eng,1080i
-Telemundo.us,WWSI,WWSI,,FALSE,ct/USLUJ,America/New_York,eng,1080i
-Telemundo.us,WYCNLD,WYCN-LD,,FALSE,ct/USPVD,America/New_York,eng,1080i
-Telemundo.us,WYYWCD,WYYW-CD,,FALSE,ct/USEVV,America/Chicago,eng,720p
+Telemundo.us,WWDTCD,WWDT-CD,,FALSE,ct/USAPF,America/New_York,spa,1080i
+Telemundo.us,WWSI,WWSI,,FALSE,ct/USLUJ,America/New_York,spa,1080i
+Telemundo.us,WYCNLD,WYCN-LD,,FALSE,ct/USPVD,America/New_York,spa,1080i
+Telemundo.us,WYYWCD,WYYW-CD,,FALSE,ct/USEVV,America/Chicago,spa,720p
 Telemundo.us,WZDCCD,WZDC-CD,,FALSE,ct/USWAS,America/New_York,spa,1080i
-Telemundo.us,WZTDLD,WZTD-LD,,FALSE,ct/USRIC,Australia/Brisbane,eng,1080i
+Telemundo.us,WZTDLD,WZTD-LD,,FALSE,ct/USRIC,Australia/Brisbane,spa,1080i
 TelemundoAfrica.za,SD,SD,,TRUE,r/SSA,Africa/Johannesburg,eng;por;spa,576i
 TelemundoAlDia.us,HD,HD,,TRUE,c/US,America/New_York,spa,1080p
 TelemundoCorpusChristi.us,SD,SD,,TRUE,ct/USCRP,America/Chicago,spa,480i
@@ -38189,7 +38239,7 @@ TeleQuebec.ca,CIVSDT,CIVS-DT,,FALSE,ct/CASBR,America/Toronto,fra,480i
 TeleQuebec.ca,CIVVDT,CIVV-DT,,FALSE,ct/CACHI,America/Toronto,fra,480i
 TeleQuebec.ca,SD,SD,,TRUE,c/CA,America/Toronto,fra,480i
 Telequince.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
-TeleQuindio.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
+TeleQuindio.co,SD,SD,,TRUE,s/CO-QUI,America/Bogota,spa,576i
 Telequivir.es,SD,SD,,TRUE,ct/ESECJ,Europe/Madrid,spa,576i
 TeleR.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 TeleradioFuturaNissa.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -38245,7 +38295,7 @@ Telestar1.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 TeleStarTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 Telestense.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TeleStereo.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
-Telesucesos.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+Telesucesos.ec,SD,SD,,TRUE,ct/ECUIO,America/Guayaquil,spa,480i
 TeleSucre.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 Telesud.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 Telesud.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -38276,7 +38326,7 @@ TeleTinTua.bf,SD,SD,,TRUE,c/BF,Africa/Ouagadougou,fra,576i
 TeleToledo.es,SD,SD,,TRUE,ct/ESTOL,Europe/Madrid,spa,576i
 TeletonTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 TeleToonAfrica.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
-TeletoonFrench.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+TeletoonFrench.ca,SD,SD,,TRUE,c/CA,America/Toronto,fra,480i
 TeletoonPlus.fr,1,1,,FALSE,c/FR,Europe/Paris,fra,576i
 TeletoonPlus.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 TeletoonPlus.pl,HD,HD,,FALSE,c/PL,Europe/Warsaw,pol,1080i
@@ -38352,12 +38402,12 @@ TelevisionA1.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 TelevisionA1Canal2.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 TelevisionAltena.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 TelevisionAmazonicaCanal9.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
-TelevisionAranda.es,SD,SD,,TRUE,s/ES-CM,Europe/Madrid,spa,576i
+TelevisionArandadeDuero.es,SD,SD,,TRUE,s/ES-CM,Europe/Madrid,spa,576i
 TelevisionAvilena.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,480i
 TelevisionAzanaque.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 TelevisionBoliviana.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 TelevisionCamaguey.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,480i
-TelevisionCanaria.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+TelevisionCanaria.es,SD,SD,,TRUE,s/ES-CN,Atlantic/Canary,spa,576i
 TelevisionCaribbean.kn,SD,SD,,TRUE,c/KN,America/St_Kitts,eng,480i
 TelevisionCaribe.us,HD,HD,,TRUE,r/AMER;r/EMEA;r/APAC,America/New_York,spa,1080p
 TelevisionComayaguaCanal40.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
@@ -39268,7 +39318,7 @@ TheWalkTV.us,WVVCLD,WVVC-LD,,FALSE,ct/USUCA,America/New_York,eng,480i
 TheWallStreetJournalLive.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TheWayTV.us,SD,SD,,TRUE,c/US,America/New_York,ara;eng,480i
 TheWeatherChannel.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-TheWeatherChannelenEspanol.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+TheWeatherChannelenEspanol.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 TheWeatherNetwork.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 TheWeddingChannel.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 TheWendyWilliamsShow.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
@@ -39480,7 +39530,7 @@ TLEstrella.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,480i
 TLN.ca,KKPMCD,KKPM-CD,,FALSE,ct/USYUB,America/Los_Angeles,eng,480p
 TLN.ca,KQSL,KQSL,,FALSE,ct/USCYI,America/New_York,eng,720p
 TLN.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
-TLNenEspanol.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+TLNenEspanol.ca,SD,SD,,TRUE,c/CA,America/Toronto,spa,480i
 TLNMediaChicago.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TLNMediaSanFrancisco.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TLNNetwork.mx,SD,SD,,TRUE,c/AO;c/BR;c/MZ,America/Mexico_City,por;eng;spa,480i
@@ -39761,7 +39811,7 @@ Toronto360TV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 Toros.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 TorreonTVCanal28.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 TorreRicca.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-Torrevision.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
+TorrevisionAlhaurindelaTorre.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
 TortuesNinjaTV.us,CA,CA,,TRUE,c/CA,America/Toronto,eng,720p
 Tosh0.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 Toshkent.uz,SD,SD,,TRUE,c/UZ,Asia/Tashkent,uzb,576i
@@ -40781,6 +40831,7 @@ TVAllamanda.br,SD,SD,,TRUE,c/BR,America/Porto_Velho,por,480i
 TVAlmassora.es,SD,SD,,TRUE,s/ES-VC,Europe/Madrid,cat;spa,576i
 TVALMG.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVAlsace.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra,1080p
+TVAlsaceInternational.fr,HD,HD,,TRUE,r/WW,Africa/Abidjan,eng,1080p
 TVAlternativa.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVAlterosaCentroOeste.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVAlterosaInterior.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
@@ -41039,7 +41090,7 @@ TVClube.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVCNAgitos.br,SD,SD,,TRUE,s/BR-AL,America/Sao_Paulo,por,480i
 TVCNetwork.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,480i
 TVCNews.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
-TVColorCanal36.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+TVColorCanal36.ec,SD,SD,,TRUE,ct/ECLAT,America/Guayaquil,spa,480i
 TVcom.be,HD,HD,,FALSE,c/BE,Europe/Brussels,fra,1080i
 TVcom.be,SD,SD,,TRUE,c/BE,Europe/Brussels,fra,576i
 TVCOMMaceio.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
@@ -41188,7 +41239,7 @@ TVFrunze.kg,SD,SD,,TRUE,c/KG,Asia/Bishkek,kir,576i
 TVFruskaGora.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 TVFuturo.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVG.gy,SD,SD,,TRUE,c/GY,Atlantic/St_Helena,eng,480i
-TVG2.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
+TVG2.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
 TVGalaksija32.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 TVGalegaBlumenau.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGaleja.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
@@ -41197,7 +41248,7 @@ TVGazetaAcre.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGazetaAlagoas.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGazetaEspiritoSanto.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGazin.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,576i
-TVGCativos.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
+TVGCativos.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
 TVGCultural.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
 TVGE.gq,SD,SD,,TRUE,c/GQ,Africa/Malabo,spa,576i
 TVGEInternacional.gq,SD,SD,,TRUE,r/NORAM;r/EMEA,Africa/Malabo,spa,576i
@@ -41224,15 +41275,15 @@ TVGloboNordeste.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGloboRiodeJaneiro.br,SD,SD,,TRUE,s/BR-RJ,America/Sao_Paulo,por,480i
 TVGloboSaoPaulo.br,SD,SD,,TRUE,s/BR-SP,America/Sao_Paulo,por,480i
 TVGloria.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
-TVGMiraRadioGalega.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
-TVGMocinos.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
+TVGMiraRadioGalega.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
+TVGMocinos.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
 TVGMomento.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
 TVGMPlus.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 TVGMusigal.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
 TVGoianiaBand.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVGolfoUraba.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 TVGolija.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
-TVGPequerrechos.es,SD,SD,,TRUE,c/ES,Europe/Madrid,glg,576i
+TVGPequerrechos.es,SD,SD,,TRUE,s/ES-GA,Europe/Madrid,glg,576i
 TVGracia.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 TVGramado.br,SD,SD,,TRUE,s/BR-RS,America/Sao_Paulo,por,480i
 TVGRANDENATALHDTVBRASIL.br,SD,SD,,TRUE,ct/BRNAT,America/Fortaleza,por,480i
@@ -41668,7 +41719,7 @@ TVOravia.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
 TVOrbis.mk,SD,SD,,TRUE,c/MK,Europe/Skopje,mkd,576i
 TVOrinoquia.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 TVOrion.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
-TvOro.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
+TvOro.ec,SD,SD,,TRUE,ct/ECMCH,America/Guayaquil,spa,576i
 TVORwanda.rw,SD,SD,,TRUE,c/RW,Africa/Kigali,eng;kin,576i
 TVOsaka.jp,JOBHDTV,JOBH-DTV,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 TVOSanVicente.cl,SD,SD,,TRUE,c/CL,America/El_Salvador,spa,480i
@@ -41826,7 +41877,6 @@ TVQuiModena.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TVQuintaRegion.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 TVQuisqueya.us,SD,SD,,TRUE,c/US;c/DO,America/New_York,spa,480i
 TVR.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
-TVR.es,SD,SD,,TRUE,ct/ESLGR,Europe/Madrid,spa,576i
 TVR.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 TVR1.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 TVR1.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
@@ -41852,7 +41902,7 @@ tvregionalnapl.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 TVReme.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVRepublika.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 TVRepublikaPlus.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
-TVReus.es,SD,SD,,TRUE,c/ES,Europe/Madrid,cat,576i
+TVReus.es,SD,SD,,TRUE,ct/ESRUS,Europe/Madrid,cat,576i
 TVRevolucao.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 TVRFolclor.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 TVRheintal.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,deu,576i
@@ -41906,6 +41956,7 @@ TVRISport.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 TVRitam.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 TVRivera.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 TVRIWorld.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,eng,576i
+TVRLaRioja.es,SD,SD,,TRUE,ct/ESLGR,Europe/Madrid,spa,576i
 TVRMoldova.md,HD,HD,,FALSE,c/MD,Europe/Chisinau,ron,1080p
 TVRMoldova.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
 TVRochense.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
@@ -42474,12 +42525,12 @@ Unearth.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 UneManizales.co,SD,SD,,TRUE,ct/COMZL,America/Bogota,spa,480i
 Unetev.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 UNETV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
-UneVinalopo.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+UneVinalopo.es,SD,SD,,TRUE,s/ES-A,Europe/Madrid,spa,576i
 UNews.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
 Unexplained.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 UngaMammor.se,NO,NO,,FALSE,c/NO,Europe/Oslo,eng;nor,720p
 UngaMammor.se,SE,SE,,TRUE,c/SE,Europe/Stockholm,eng;swe,720p
-UNIANDESTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+UNIANDESTV.ec,SD,SD,,TRUE,ct/ECATF,America/Guayaquil,spa,480i
 UNIANSerial.ua,HD,HD,,FALSE,c/UA,Europe/Kyiv,ukr,1080i
 UNIANSerial.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 Unicable.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa;eng,480i
@@ -42502,8 +42553,8 @@ UnifiSports3.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,msa;eng,576i
 UnifiSports4.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,msa;eng,576i
 Unifranz.bo,HD,HD,,TRUE,c/BO;s/BO-L;r/LATAM,America/La_Paz,spa,720p
 Unikum.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-UniMas.us,Central,Central,,FALSE,c/US,America/Chicago,eng,480i
-UniMas.us,East,East,,TRUE,c/US,America/New_York,eng,480i
+UniMas.us,Central,Central,,FALSE,c/US,America/Chicago,spa,480i
+UniMas.us,East,East,,TRUE,c/US,America/New_York,spa,480i
 UniMas.us,K15HJD,K15HJ-D,,FALSE,ct/USIGD,America/New_York,spa,720p
 UniMas.us,KAJB,KAJB,,FALSE,ct/USCLR,America/Phoenix,spa,1080i
 UniMas.us,KAKWDT,KAKW-DT,,FALSE,ct/USILE,America/Chicago,spa,720p
@@ -42519,24 +42570,24 @@ UniMas.us,KFSFDT,KFSF-DT,,FALSE,ct/USVLO,America/Los_Angeles,spa,720p
 UniMas.us,KFTHDT,KFTH-DT,,FALSE,ct/USAZC,America/New_York,spa,720p
 UniMas.us,KFTRDT,KFTR-DT,,FALSE,ct/USONT,America/Boise,spa,720p
 UniMas.us,KFTUDT,KFTU-DT,,FALSE,ct/USDUG,Europe/Isle_of_Man,spa,720p
-UniMas.us,KGHBCD,KGHB-CD,,FALSE,ct/USPUB,America/Denver,eng,1080i
+UniMas.us,KGHBCD,KGHB-CD,,FALSE,ct/USPUB,America/Denver,spa,1080i
 UniMas.us,KKTFLD,KKTF-LD,,FALSE,ct/USCIC,America/Los_Angeles,spa,480i
 UniMas.us,KMEXDT,KMEX-DT,,FALSE,ct/USLAX,America/Santiago,spa,480i
 UniMas.us,KNVO,KNVO,,FALSE,ct/USTXC,America/Chicago,spa,480i
 UniMas.us,KPMR,KPMR,,FALSE,ct/USSBA,America/Santiago,spa,480i
 UniMas.us,KRNSCD,KRNS-CD,,FALSE,ct/USRNO,America/Los_Angeles,spa,1080i
 UniMas.us,KSMSTV,KSMS-TV,,FALSE,ct/USMY3,America/Los_Angeles,spa,480i
-UniMas.us,KSTRDT,KSTR-DT,,FALSE,ct/USIRT,America/New_York,eng,1080p
+UniMas.us,KSTRDT,KSTR-DT,,FALSE,ct/USIRT,America/New_York,spa,1080p
 UniMas.us,KTFFDT,KTFF-DT,,FALSE,ct/USPTV,America/New_York,spa,720p
-UniMas.us,KTFFLD,KTFF-LD,,FALSE,ct/USFAT,America/Los_Angeles,eng,720p
+UniMas.us,KTFFLD,KTFF-LD,,FALSE,ct/USFAT,America/Los_Angeles,spa,720p
 UniMas.us,KTFKDT,KTFK-DT,,FALSE,ct/USSCK,America/Los_Angeles,spa,720p
-UniMas.us,KTFN,KTFN,,FALSE,ct/USELP,America/Denver,eng,1080i
+UniMas.us,KTFN,KTFN,,FALSE,ct/USELP,America/Denver,spa,1080i
 UniMas.us,KTFOCD,KTFO-CD,,FALSE,ct/USAUS,America/Chicago,spa,720p
 UniMas.us,KTFQTV,KTFQ-TV,,FALSE,ct/USABQ,America/Denver,spa,1080i
 UniMas.us,KTFVCD,KTFV-CD,,FALSE,ct/USTXC,America/Chicago,spa,1080i
 UniMas.us,KTSBCD,KTSB-CD,,FALSE,ct/USSMX,America/Santiago,spa,1080i
 UniMas.us,KTVWDT,KTVW-DT,,FALSE,ct/USPHX,America/Phoenix,spa,720p
-UniMas.us,KTXH,KTXH,,FALSE,ct/USHOU,America/Chicago,eng,1080p
+UniMas.us,KTXH,KTXH,,FALSE,ct/USHOU,America/Chicago,spa,1080p
 UniMas.us,KUOK,KUOK,,FALSE,ct/USWWR,America/Chicago,spa,480i
 UniMas.us,KUTHDT,KUTH-DT,,FALSE,ct/USPVU,America/Denver,spa,720p
 UniMas.us,KUTUCD,KUTU-CD,,FALSE,ct/USTUL,America/Chicago,spa,1080i
@@ -42544,30 +42595,30 @@ UniMas.us,KUVECD,KUVE-CD,,FALSE,ct/USTUZ,America/Phoenix,spa,720p
 UniMas.us,KUVEDT,KUVE-DT,,FALSE,ct/USGV6,America/New_York,spa,720p
 UniMas.us,KUVIDT,KUVI-DT,,FALSE,ct/USBFL,America/Los_Angeles,spa,720p
 UniMas.us,KUVNDT,KUVN-DT,,FALSE,ct/USGRX,America/New_York,spa,720p
-UniMas.us,KUVSDT,KUVS-DT,,FALSE,ct/USMOD,America/Los_Angeles,eng,720p
+UniMas.us,KUVSDT,KUVS-DT,,FALSE,ct/USMOD,America/Los_Angeles,spa,720p
 UniMas.us,KVSNDT,KVSN-DT,,FALSE,ct/USPUB,America/Denver,spa,480i
 UniMas.us,KXLNDT,KXLN-DT,,FALSE,ct/USRSG,America/New_York,spa,720p
 UniMas.us,Mountain,Mountain,,FALSE,c/US,America/Denver,spa,480i
-UniMas.us,WAMIDT,WAMI-DT,,FALSE,ct/USHWO,America/New_York,eng,720p
-UniMas.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
-UniMas.us,WFDCDT,WFDC-DT,,FALSE,ct/USARP,America/New_York,eng,720p
-UniMas.us,WFPACD,WFPA-CD,,FALSE,ct/USPHL,America/New_York,eng,720p
-UniMas.us,WFTYDT,WFTY-DT,,FALSE,ct/USSTY,America/New_York,eng,720p
-UniMas.us,WFUTDT,WFUT-DT,,FALSE,ct/USEWR,America/New_York,eng,720p
-UniMas.us,WJMFLD,WJMF-LD,,FALSE,ct/USJAN,America/Chicago,eng,480i
-UniMas.us,WLLCLD,WLLC-LD,,FALSE,ct/USBNA,America/Chicago,eng,480i
-UniMas.us,WLZELD,WLZE-LD,,FALSE,ct/USFMY,America/New_York,eng,720p
-UniMas.us,WOTF,WOTF,,FALSE,ct/USORL,America/New_York,eng,480i
-UniMas.us,WQHSDT,WQHS-DT,,FALSE,ct/USCLE,America/New_York,eng,720p
-UniMas.us,WRCFCD,WRCF-CD,,FALSE,ct/USORL,America/New_York,eng,1080i
-UniMas.us,WTNCLD,WTNC-LD,,FALSE,ct/USDUR,America/New_York,eng,720p
-UniMas.us,WUTFTV,WUTF-TV,,FALSE,ct/USORH,America/New_York,eng,1080i
-UniMas.us,WUTHCD,WUTH-CD,,FALSE,ct/USHFD,America/New_York,eng,1080i
-UniMas.us,WUVCDT,WUVC-DT,,FALSE,ct/USFAY,America/New_York,eng,720p
-UniMas.us,WUVFLD,WUVF-LD,,FALSE,ct/USAPF,America/New_York,eng,720p
-UniMas.us,WUVGDT,WUVG-DT,,FALSE,ct/USAHN,America/New_York,eng,720p
-UniMas.us,WUVN,WUVN,,FALSE,ct/USHFD,America/New_York,eng,1080i
-UniMas.us,WXTVDT,WXTV-DT,,FALSE,ct/USPAT,America/New_York,eng,720p
+UniMas.us,WAMIDT,WAMI-DT,,FALSE,ct/USHWO,America/New_York,spa,720p
+UniMas.us,West,West,,FALSE,c/US,America/Los_Angeles,spa,480i
+UniMas.us,WFDCDT,WFDC-DT,,FALSE,ct/USARP,America/New_York,spa,720p
+UniMas.us,WFPACD,WFPA-CD,,FALSE,ct/USPHL,America/New_York,spa,720p
+UniMas.us,WFTYDT,WFTY-DT,,FALSE,ct/USSTY,America/New_York,spa,720p
+UniMas.us,WFUTDT,WFUT-DT,,FALSE,ct/USEWR,America/New_York,spa,720p
+UniMas.us,WJMFLD,WJMF-LD,,FALSE,ct/USJAN,America/Chicago,spa,480i
+UniMas.us,WLLCLD,WLLC-LD,,FALSE,ct/USBNA,America/Chicago,spa,480i
+UniMas.us,WLZELD,WLZE-LD,,FALSE,ct/USFMY,America/New_York,spa,720p
+UniMas.us,WOTF,WOTF,,FALSE,ct/USORL,America/New_York,spa,480i
+UniMas.us,WQHSDT,WQHS-DT,,FALSE,ct/USCLE,America/New_York,spa,720p
+UniMas.us,WRCFCD,WRCF-CD,,FALSE,ct/USORL,America/New_York,spa,1080i
+UniMas.us,WTNCLD,WTNC-LD,,FALSE,ct/USDUR,America/New_York,spa,720p
+UniMas.us,WUTFTV,WUTF-TV,,FALSE,ct/USORH,America/New_York,spa,1080i
+UniMas.us,WUTHCD,WUTH-CD,,FALSE,ct/USHFD,America/New_York,spa,1080i
+UniMas.us,WUVCDT,WUVC-DT,,FALSE,ct/USFAY,America/New_York,spa,720p
+UniMas.us,WUVFLD,WUVF-LD,,FALSE,ct/USAPF,America/New_York,spa,720p
+UniMas.us,WUVGDT,WUVG-DT,,FALSE,ct/USAHN,America/New_York,spa,720p
+UniMas.us,WUVN,WUVN,,FALSE,ct/USHFD,America/New_York,spa,1080i
+UniMas.us,WXTVDT,WXTV-DT,,FALSE,ct/USPAT,America/New_York,spa,720p
 UnimaxTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 UniNettunoUniversityTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Uninter1.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
@@ -42661,11 +42712,11 @@ UniversTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 UniversTV.es,SD,SD,,TRUE,s/ES-VC,Europe/Madrid,spa,576i
 UniverTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 UnivespTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
-Univision.us,East,East,,TRUE,c/US,America/New_York,eng,480i
-Univision.us,EastHD,East HD,,FALSE,c/US,America/New_York,eng,1080p
+Univision.us,East,East,,TRUE,c/US,America/New_York,spa,480i
+Univision.us,EastHD,East HD,,FALSE,c/US,America/New_York,spa,1080p
 Univision.us,KABECD,KABE-CD,,FALSE,ct/USBFL,America/Los_Angeles,spa,720p
 Univision.us,KAKWDT,KAKW-DT,,FALSE,ct/USILE,America/Chicago,spa,720p
-Univision.us,KANGLD,KANG-LD,,FALSE,ct/USSJT,America/Chicago,eng,480i
+Univision.us,KANGLD,KANG-LD,,FALSE,ct/USSJT,America/Chicago,spa,480i
 Univision.us,KBNTCD,KBNT-CD,,FALSE,ct/USSAN,America/Los_Angeles,spa,1080i
 Univision.us,KBZOLD,KBZO-LD,,FALSE,ct/USLBB,America/Chicago,spa,1080i
 Univision.us,KCEC,KCEC,,FALSE,ct/USWBU,America/Denver,spa,1080i
@@ -42675,7 +42726,7 @@ Univision.us,KDJTCD,KDJT-CD,,FALSE,ct/USSNS,America/Los_Angeles,spa,1080i
 Univision.us,KDTVCD,KDTV-CD,,FALSE,ct/USSTS,America/Argentina/Salta,spa,720p
 Univision.us,KEUSLD,KEUS-LD,,FALSE,ct/USSJT,America/Chicago,spa,1080i
 Univision.us,KEUVLD,KEUV-LD,,FALSE,ct/USEKA,America/Los_Angeles,spa,480i
-Univision.us,KEVALD,KEVA-LD,,FALSE,ct/USBOI,America/Boise,eng,1080i
+Univision.us,KEVALD,KEVA-LD,,FALSE,ct/USBOI,America/Boise,spa,1080i
 Univision.us,KEZTCD,KEZT-CD,,FALSE,ct/USSAC,America/Los_Angeles,spa,720p
 Univision.us,KFPHCD,KFPH-CD,,FALSE,ct/USPHX,America/Phoenix,spa,480i
 Univision.us,KFSFDT,KFSF-DT,,FALSE,ct/USVLO,America/Los_Angeles,spa,720p
@@ -42693,7 +42744,7 @@ Univision.us,KORO,KORO,,FALSE,ct/USCRP,America/Chicago,spa,1080i
 Univision.us,KORXCD,KORX-CD,,FALSE,ct/USALW,America/Los_Angeles,spa,1080i
 Univision.us,KPMR,KPMR,,FALSE,ct/USSBA,America/Santiago,spa,1080i
 Univision.us,KRENTV,KREN-TV,,FALSE,ct/USRNO,America/Los_Angeles,spa,1080i
-Univision.us,KRVULD,KRVU-LD,,FALSE,ct/USRDD,America/Los_Angeles,eng,1080i
+Univision.us,KRVULD,KRVU-LD,,FALSE,ct/USRDD,America/Los_Angeles,spa,1080i
 Univision.us,KSMSTV,KSMS-TV,,FALSE,ct/USMY3,America/Los_Angeles,spa,1080i
 Univision.us,KTFFDT,KTFF-DT,,FALSE,ct/USPTV,America/New_York,spa,720p
 Univision.us,KTFKDT,KTFK-DT,,FALSE,ct/USSCK,America/Los_Angeles,spa,720p
@@ -42710,8 +42761,8 @@ Univision.us,KUVECD,KUVE-CD,,FALSE,ct/USTUZ,America/Phoenix,spa,720p
 Univision.us,KUVEDT,KUVE-DT,,FALSE,ct/USGV6,America/New_York,spa,720p
 Univision.us,KUVIDT,KUVI-DT,,FALSE,ct/USBFL,America/Los_Angeles,spa,720p
 Univision.us,KUVSDT,KUVS-DT,,FALSE,ct/USMOD,America/Los_Angeles,spa,720p
-Univision.us,KVERCD,KVER-CD,,FALSE,ct/USPSP,America/Los_Angeles,eng,480i
-Univision.us,KVHP,KVHP,,FALSE,ct/USLCH,America/Chicago,eng,480i
+Univision.us,KVERCD,KVER-CD,,FALSE,ct/USPSP,America/Los_Angeles,spa,480i
+Univision.us,KVHP,KVHP,,FALSE,ct/USLCH,America/Chicago,spa,480i
 Univision.us,KVOSTV,KVOS-TV,,FALSE,ct/USBLI,America/Los_Angeles,spa,720p
 Univision.us,KVSNDT,KVSN-DT,,FALSE,ct/USPUB,America/Denver,spa,1080i
 Univision.us,KVVKCD,KVVK-CD,,FALSE,ct/USKWC,America/Los_Angeles,spa,1080i
@@ -42720,32 +42771,32 @@ Univision.us,KWEXDT,KWEX-DT,,FALSE,ct/USSAT,America/Santiago,spa,720p
 Univision.us,KWNLCD,KWNL-CD,,FALSE,ct/USBNT,America/New_York,spa,1080i
 Univision.us,KXLNDT,KXLN-DT,,FALSE,ct/USRSG,America/New_York,spa,720p
 Univision.us,KXUNLD,KXUN-LD,,FALSE,ct/USFSM,America/Edmonton,spa,1080i
-Univision.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
-Univision.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,eng,1080p
-Univision.us,WFTYDT,WFTY-DT,,FALSE,ct/USSTY,America/New_York,eng,720p
-Univision.us,WGBODT,WGBO-DT,,FALSE,ct/USJOT,America/Chicago,eng,720p
-Univision.us,WHMBTV,WHMB-TV,,FALSE,ct/USIND,America/Indiana/Indianapolis,eng,720p
-Univision.us,WHMETV,WHME-TV,,FALSE,ct/USSBN,America/Indiana/Indianapolis,eng,720p
-Univision.us,WLLCLD,WLLC-LD,,FALSE,ct/USBNA,America/Chicago,eng,480i
+Univision.us,West,West,,FALSE,c/US,America/Los_Angeles,spa,480i
+Univision.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,spa,1080p
+Univision.us,WFTYDT,WFTY-DT,,FALSE,ct/USSTY,America/New_York,spa,720p
+Univision.us,WGBODT,WGBO-DT,,FALSE,ct/USJOT,America/Chicago,spa,720p
+Univision.us,WHMBTV,WHMB-TV,,FALSE,ct/USIND,America/Indiana/Indianapolis,spa,720p
+Univision.us,WHMETV,WHME-TV,,FALSE,ct/USSBN,America/Indiana/Indianapolis,spa,720p
+Univision.us,WLLCLD,WLLC-LD,,FALSE,ct/USBNA,America/Chicago,spa,480i
 Univision.us,WLTVDT,WLTV-DT,,FALSE,ct/USMIA,America/New_York,spa,720p
 Univision.us,WLZELD,WLZE-LD,,FALSE,ct/USFMY,America/New_York,spa,1080i
-Univision.us,WPHLTV,WPHL-TV,,FALSE,ct/USPHL,America/New_York,eng,720p
-Univision.us,WPSG,WPSG,,FALSE,ct/USPHL,America/New_York,eng,1080p
-Univision.us,WQHSDT,WQHS-DT,,FALSE,ct/USCLE,America/New_York,eng,720p
-Univision.us,WRDC,WRDC,,FALSE,ct/USDUR,America/New_York,eng,720p
-Univision.us,WSJV,WSJV,,FALSE,ct/USEKI,America/Indiana/Indianapolis,eng,720p
-Univision.us,WSTEDT,WSTE-DT,,FALSE,c/PR,America/Puerto_Rico,eng,1080i
-Univision.us,WTNCLD,WTNC-LD,,FALSE,ct/USDUR,America/New_York,eng,720p
-Univision.us,WUMNLD,WUMN-LD,,FALSE,ct/USMES,America/Chicago,eng,720p
-Univision.us,WUNI,WUNI,,FALSE,ct/USORH,Africa/Johannesburg,eng,1080p
-Univision.us,WUVCDT,WUVC-DT,,FALSE,ct/USFAY,America/New_York,eng,720p
+Univision.us,WPHLTV,WPHL-TV,,FALSE,ct/USPHL,America/New_York,spa,720p
+Univision.us,WPSG,WPSG,,FALSE,ct/USPHL,America/New_York,spa,1080p
+Univision.us,WQHSDT,WQHS-DT,,FALSE,ct/USCLE,America/New_York,spa,720p
+Univision.us,WRDC,WRDC,,FALSE,ct/USDUR,America/New_York,spa,720p
+Univision.us,WSJV,WSJV,,FALSE,ct/USEKI,America/Indiana/Indianapolis,spa,720p
+Univision.us,WSTEDT,WSTE-DT,,FALSE,c/PR,America/Puerto_Rico,spa,1080i
+Univision.us,WTNCLD,WTNC-LD,,FALSE,ct/USDUR,America/New_York,spa,720p
+Univision.us,WUMNLD,WUMN-LD,,FALSE,ct/USMES,America/Chicago,spa,720p
+Univision.us,WUNI,WUNI,,FALSE,ct/USORH,Africa/Johannesburg,spa,1080p
+Univision.us,WUVCDT,WUVC-DT,,FALSE,ct/USFAY,America/New_York,spa,720p
 Univision.us,WUVFLD,WUVF-LD,,FALSE,ct/USAPF,America/New_York,spa,1080i
-Univision.us,WUVGDT,WUVG-DT,,FALSE,ct/USAHN,Europe/Athens,eng,720p
-Univision.us,WUVN,WUVN,,FALSE,ct/USSFY,America/Chicago,eng,480i
-Univision.us,WUVPDT,WUVP-DT,,FALSE,ct/USVIN,America/New_York,eng,720p
+Univision.us,WUVGDT,WUVG-DT,,FALSE,ct/USAHN,Europe/Athens,spa,720p
+Univision.us,WUVN,WUVN,,FALSE,ct/USSFY,America/Chicago,spa,480i
+Univision.us,WUVPDT,WUVP-DT,,FALSE,ct/USVIN,America/New_York,spa,720p
 Univision.us,WVEATV,WVEA-TV,,FALSE,ct/USTPA,America/New_York,spa,720p
 Univision.us,WVENTV,WVEN-TV,,FALSE,ct/USMLB,America/New_York,spa,720p
-Univision.us,WWJEDT,WWJE-DT,,FALSE,ct/USDNP,America/New_York,eng,1080p
+Univision.us,WWJEDT,WWJE-DT,,FALSE,ct/USDNP,America/New_York,spa,1080p
 UnivisionCanada.ca,SD,SD,,TRUE,c/CA,America/Toronto,spa,480i
 UnivisionLatinAmerica.mx,Panregional,Panregional,,TRUE,r/HISPAM,America/Mexico_City,spa,480i
 UnivisionTlnovelas.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
@@ -42756,7 +42807,7 @@ Uno4.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 UnoTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 UnovisionTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 Unserding.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
-UnsionTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+UnsionTV.ec,SD,SD,,TRUE,ct/ECCUE,America/Guayaquil,spa,480i
 UnsolvedMysteries.us,UK,UK,,FALSE,c/UK,Europe/London,eng,576i
 UnsolvedMysteries.us,US,US,,TRUE,c/US,America/New_York,eng,480i
 UNTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
@@ -42867,7 +42918,7 @@ UtsavPlus.uk,HD,HD,,FALSE,c/UK,Europe/London,hin,1080i
 UtsavPlus.uk,SD,SD,,TRUE,c/UK,Europe/London,hin,576i
 UTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 UTV.cz,SD,SD,,TRUE,c/CZ,Europe/Prague,ces,576i
-UTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+UTV.ec,SD,SD,,TRUE,ct/ECIBA,America/Guayaquil,spa,480i
 UTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 UTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
 UTV.lc,SD,SD,,TRUE,c/LC,America/St_Lucia,eng,480i
@@ -43741,7 +43792,7 @@ VosTV.bo,SD,SD,,TRUE,ct/BOALT,America/La_Paz,spa,480i
 VosTV.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
 VOSTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 VosyTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
-VOTV.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
+VOTVVallesOriental.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
 VouliTV.cy,SD,SD,,TRUE,c/CY,Asia/Nicosia,ell,576i
 VOVTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 VOX.at,HD,HD,,FALSE,c/AT,Europe/Vienna,deu,1080i
@@ -44726,6 +44777,7 @@ WOWOWPlus.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 WOWOWPrime.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 WowShopChinese.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,zho,576i
 WowShopMalay.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,msa,576i
+WOWtv.ca,HD,HD,,TRUE,c/CA,America/Toronto,zho,1080i
 WOWTV.sv,SD,SD,,TRUE,c/SV;c/PE,America/El_Salvador,spa,480i
 WOXTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
 WPAATV.us,SD,SD,,TRUE,ct/USWFD,America/New_York,eng,480i
@@ -44811,7 +44863,7 @@ WTVRTV63.us,SD,SD,,TRUE,ct/USRIC,Australia/Brisbane,eng,480i
 WTVZTV332.us,SD,SD,,TRUE,ct/USORF,America/New_York,eng,480i
 WTVZTV333.us,SD,SD,,TRUE,ct/USORF,America/New_York,eng,480i
 WTXFTV573.us,SD,SD,,TRUE,ct/USPHL,America/New_York,eng,480i
-WuanPlus.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+WuanPlus.ec,SD,SD,,TRUE,ct/ECGYE,America/Guayaquil,spa,480i
 WUCFTV451.us,HD,HD,,TRUE,ct/USORL,America/New_York,eng,720p
 WUEKLD265.us,SD,SD,,TRUE,ct/USCCO,America/New_York,eng,480i
 WUJA581.pr,HD,HD,,TRUE,c/PR,America/Puerto_Rico,spa,720p
@@ -44846,7 +44898,7 @@ WWJS146.us,SD,SD,,TRUE,ct/USHKY,America/New_York,eng,480i
 WWJTV624.us,SD,SD,,TRUE,ct/USDET,America/Detroit,eng,480i
 WWLMCD201.us,SD,SD,,TRUE,ct/USWSG,America/New_York,eng,480i
 WWLTV45.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
-WWLTV48.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
+WWLTV48.us,SD,SD,,TRUE,ct/USMSY,America/Chicago,eng,480i
 WWMT32.us,HD,HD,,TRUE,ct/USAZO,America/New_York,eng,1080i
 WWONTVChannel48.us,SD,SD,,TRUE,s/US-NY,America/New_York,eng,480i
 WWTV.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
@@ -44990,6 +45042,7 @@ Xplore.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 Xplore.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 XploreTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 XpressoJovenRadio.cr,SD,SD,,TRUE,c/CR,America/La_Paz,spa,480i
+XpressTVParaguari.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 XPTV1.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
 XPTV2.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
 XPTVUS.es,SD,SD,,TRUE,c/ES,Europe/Madrid,eng,576i
@@ -45054,6 +45107,8 @@ YahooNews.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 YahwehPropheticTV.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
 YakaarTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 Yakutiya24.ru,SD,SD,,TRUE,s/RU-SA,Europe/Moscow,rus,576i
+Yalduti.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,720p
+YaldutiSongs.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 YaldutIsraelit.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 YaltaTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,480p
 Yamal.ru,SD,SD,,TRUE,s/RU-YAN,Europe/Moscow,rus,576i
@@ -45221,6 +45276,7 @@ YouTubeTVZen.us,HD,HD,,TRUE,c/US,America/New_York,eng,1080p
 Youtv.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
 YouTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 YOYInternational.id,HD,HD,,TRUE,r/ASIA;r/EUR;r/AMER;r/CIS;r/OCE,Asia/Jakarta,ind,1080p
+Yoyo.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,720p
 YRFMusic.in,Nepal,Nepal,,FALSE,c/NP;c/IN,Asia/Kolkata,hin,576i
 YRFMusic.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,1080p
 YSTV.mu,SD,SD,,TRUE,c/MU,Indian/Mauritius,fra,576i
@@ -45242,7 +45298,7 @@ YueyangNewsChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 YueyangPublicChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 YueyangScienceEducationChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 YuGiOh.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-YuGiOhenespanol.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+YuGiOhenespanol.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 Yulin1.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 Yulin2.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 Yuma77.us,SD,SD,,TRUE,ct/USYUM,America/Phoenix,eng;spa,480i
@@ -45355,7 +45411,7 @@ ZappingMusic.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 Zaptv.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 ZapViva.ao,SD,SD,,TRUE,c/AO,Africa/Luanda,por,576i
 ZapVivaInternacional.ao,SD,SD,,TRUE,c/AO;c/PT;c/MZ,Africa/Luanda,por,576i
-ZaracayTV.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+ZaracayTV.ec,SD,SD,,TRUE,ct/ECSDO,America/Guayaquil,spa,480i
 ZarinTV.us,SD,SD,,TRUE,c/US,America/Los_Angeles,pus;ara,480i
 ZarokTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,kur;zza,576i
 ZASTV.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
