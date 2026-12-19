@@ -99,6 +99,8 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-name="V Tamil [OliDigital]" group-title="Other",V Tamil [OliDigital]
 https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
+#EXTINF:-1 tvg-name="titanfile" group-title="Other",titanfile
+https://zee5vod.akamaized.net/drm1/titanfile/dash/MOVIES/V2PRIME/4K/ATMOS/SAM_BAHADUR/SAM_BAHADUR_4K_15012024_hi_ce3bf342a1a084e007dbd6555abf5519/manifest.mpd?c3.ri=6901304522390387240
 #EXTINF:-1 tvg-name="Bollywood Classic" group-title="Other",Bollywood Classic
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-name="DD Vyas" group-title="Other",DD Vyas
@@ -130,8 +132,6 @@ https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8
 #EXTINF:-1 tvg-name="Shine Kannada TV" group-title="Other",Shine Kannada TV
 https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
-https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797512854~exp=1797534454~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_a86db7e1-df79-4b4a-81b8-d358abeb16be_US_172.200.175.190_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_a86db7e1-df79-4b4a-81b8-d358abeb16be_US_172.200.175.190_yupptv_1_channel_2688_-1~hmac=937546ca12b7c5b5e59ed9d19cd899edd90f8c20719c275cd7170b2e3fd662e3&ads.content_custom_3_param=yuppfastint&ads.ip=172.200.175.190&did=a86db7e1-df79-4b4a-81b8-d358abeb16be&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
-#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797515204~exp=1797536804~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_4ed9b91e-fb2d-41f1-aff4-97058fc3b18a_US_172.200.175.190_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_4ed9b91e-fb2d-41f1-aff4-97058fc3b18a_US_172.200.175.190_yupptv_1_channel_2688_-1~hmac=894cd70444c081c137695e99a1dde70ab26c80ea3cbc12546e5fafe0a1b78ccc&ads.content_custom_3_param=yuppfastint&ads.ip=172.200.175.190&did=4ed9b91e-fb2d-41f1-aff4-97058fc3b18a&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797517666~exp=1797539266~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_8381e0a2-7aaf-44f5-b639-d74c53d5ec4c_US_20.14.214.87_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_8381e0a2-7aaf-44f5-b639-d74c53d5ec4c_US_20.14.214.87_yupptv_1_channel_2688_-1~hmac=42f14a9c4dcdd08c5e9ef0e8f746dd6c60f17ac57c561db1acbd772b33c11909&ads.content_custom_3_param=yuppfastint&ads.ip=20.14.214.87&did=8381e0a2-7aaf-44f5-b639-d74c53d5ec4c&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
@@ -139,16 +139,24 @@ https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=179
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797519282~exp=1797540882~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_3c880f80-321e-458d-b24b-4e653e5b08b4_US_20.14.214.87_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_3c880f80-321e-458d-b24b-4e653e5b08b4_US_20.14.214.87_yupptv_1_channel_2688_-1~hmac=e79a857afa3f0b0393483e20184ecb68cd298c3988c88d24907369d5efb9dfe9&ads.content_custom_3_param=yuppfastint&ads.ip=20.14.214.87&did=3c880f80-321e-458d-b24b-4e653e5b08b4&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797521133~exp=1797542733~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_0aaefe54-f360-4e98-8956-e39df795a183_US_20.14.214.87_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_0aaefe54-f360-4e98-8956-e39df795a183_US_20.14.214.87_yupptv_1_channel_2688_-1~hmac=e642441d6865a21bb965d65430fbfa36fc5ab40a39275a749ef6b60db062e6a7&ads.content_custom_3_param=yuppfastint&ads.ip=20.14.214.87&did=0aaefe54-f360-4e98-8956-e39df795a183&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
+#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
+https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797525611~exp=1797547211~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_7b8e0523-0ac8-469f-b79c-2d7f20f535e9_US_48.214.149.60_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_7b8e0523-0ac8-469f-b79c-2d7f20f535e9_US_48.214.149.60_yupptv_1_channel_2688_-1~hmac=56f5fa4b7ec684b82df1d58efcd52af410e72f497a076ef15adca8548b75b3c8&ads.content_custom_3_param=yuppfastint&ads.ip=48.214.149.60&did=7b8e0523-0ac8-469f-b79c-2d7f20f535e9&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="seq 33196998" group-title="Other",seq 33196998
 https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8
 #EXTINF:-1 tvg-name="seq 43572156" group-title="Other",seq 43572156
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:-1 tvg-name="sefatdsi" group-title="Other",sefatdsi
+https://tvs2.aynaott.com/ZeeBanglaHD/index.m3u8
 #EXTINF:-1 tvg-name="Bollywood HD" group-title="Other",Bollywood HD
 http://176.113.48.221:8986/71
+#EXTINF:-1 tvg-name="sefatdsi" group-title="Other",sefatdsi
+https://tvs2.aynaott.com/ZeeBanglaHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Selva Tamil TV" group-title="Other",Selva Tamil TV
 https://stream.sscloud7.in/live/selvatamiltv/index.mpd
 #EXTINF:-1 tvg-name="Fazal TV SD" group-title="Religious",Fazal TV SD
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="MahdawiounTV (1080p) [Geo-blocked]" group-title="Religious",MahdawiounTV (1080p) [Geo-blocked]
+https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
 #EXTINF:-1 tvg-name="Britain Tamil Bhakthi" group-title="Religious",Britain Tamil Bhakthi
 http://btc.inet.moe/live/btctv/index.m3u8
 #EXTINF:-1 tvg-name="Tamil Pirai TV" group-title="Religious",Tamil Pirai TV
