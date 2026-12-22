@@ -33,12 +33,20 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 https://streams2.sofast.tv/ptnr-yupptv/title-BOLLYWOOD-4U-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/22d13e33-8705-40e8-9809-4e80aa795f15/manifest.m3u8?ads.channel=6604&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&hdnts=st=1757249403~exp=1757271003~acl=!*/ptnr-yupptv/title-BOLLYWOOD-4U-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/22d13e33-8705-40e8-9809-4e80aa795f15/*!/payload/yupptvott_5_-1_f22a9ff995a34b88_IN_171.76.87.153_yuppfast_2_channel_47_-1/*~data=yupptvott_5_-1_f22a9ff995a34b88_IN_171.76.87.153_yuppfast_2_channel_47_-1~hmac=a8fb2d44cab56e3982eaeb59f59beb88a5ef4665a9d7515a94c3df9056999abe&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.channel_name=Bollywood4U&ads.language=HIN&ads.user=0
 #EXTINF:-1 tvg-name="Omroep Zeeland" group-title="News",Omroep Zeeland
 http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
+#EXTINF:-1 tvg-name="BBC Live News (48k)" group-title="News",BBC Live News (48k)
+http://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio%3d48000.norewind.m3u8
 #EXTINF:-1 tvg-name="JJ News Tamil" group-title="News",JJ News Tamil
 https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
+#EXTINF:-1 tvg-name="tamil music, tamil songs" x-codec="AAC+ 78 kbps",AIR Tuticorin" group-title="News",tamil music, tamil songs" x-codec="AAC+ 78 kbps",AIR Tuticorin
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8
+#EXTINF:-1 tvg-name="Newsreel - News of Iran - 113 (1957)" group-title="News",Newsreel - News of Iran - 113 (1957)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/Newsreel_-_News_of_Iran_-_113.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 #EXTINF:-1 tvg-name="One Kannada News" group-title="News",One Kannada News
 https://mars.streambridge.cloud/onekannadanews/live/playlist.m3u8
 #EXTINF:-1 tvg-name="tv9 Telemaremma (576p)" group-title="News",tv9 Telemaremma (576p)
 https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
+#EXTINF:-1 tvg-name="amg00864" group-title="Other",amg00864
+https://amg00864-shemarooenterta-shemabollywood-plex-wyasl.amagi.tv/ts-us-e2-n1/playlist/amg00864-shemarooenterta-shemabollywood-plex/playlist.m3u8
 #EXTINF:-1 tvg-name="BOLLYWOOD 4U" group-title="Other",BOLLYWOOD 4U
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/22d13e33-8705-40e8-9809-4e80aa795f15/manifest.m3u8?hdnts=st=1797039204~exp=1797060804~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/22d13e33-8705-40e8-9809-4e80aa795f15/*!/payload/yupptvott_5_-1_481dc907-f199-4e46-9407-5648b38ab7f2_US_172.182.211.27_yupptv_1_channel_6604_-1/*~data=yupptvott_5_-1_481dc907-f199-4e46-9407-5648b38ab7f2_US_172.182.211.27_yupptv_1_channel_6604_-1~hmac=88bbf2f0f31cb38bccbe57b8ab8df6ce7e0a8c28705d102632a67f94421cbb21&ads.content_custom_3_param=yuppfastint&ads.ip=172.182.211.27&did=481dc907-f199-4e46-9407-5648b38ab7f2&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=6604&ads.channel_name=BOLLYWOOD4U&ads.language=HIN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="BOLLYWOOD 4U" group-title="Other",BOLLYWOOD 4U
@@ -71,8 +79,6 @@ https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02
 https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 #EXTINF:-1 tvg-name="Peace TV Urdu" group-title="Other",Peace TV Urdu
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
-#EXTINF:-1 tvg-name="rferl" group-title="Other",rferl
-https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony KAL Hindi (1080p)" group-title="Other",Sony KAL Hindi (1080p)
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="The Pet Collective India (720p)" group-title="Other",The Pet Collective India (720p)
@@ -127,18 +133,44 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
 http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="seq 43571963" group-title="Other",seq 43571963
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeesalaam/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/426c6db7-595e-4aa8-859c-7e86ed2811d0/af896be5-4743-41fc-8b6a-eb05e44f3a6e/3.m3u8
+#EXTINF:-1 tvg-name="south india, tamil" x-codec="UNKNOWN",AIR Madurai FM" group-title="Other",south india, tamil" x-codec="UNKNOWN",AIR Madurai FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8
+#EXTINF:-1 tvg-name="tamil" x-codec="UNKNOWN",AIR KODAI FM" group-title="Other",tamil" x-codec="UNKNOWN",AIR KODAI FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8
+#EXTINF:-1 tvg-name="tamil" x-codec="UNKNOWN",AIR Nagercoil" group-title="Other",tamil" x-codec="UNKNOWN",AIR Nagercoil
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
+#EXTINF:-1 tvg-name="tamil, tamil fm" x-codec="UNKNOWN",AIT Tirunelveli FM" group-title="Other",tamil, tamil fm" x-codec="UNKNOWN",AIT Tirunelveli FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8
 #EXTINF:-1 tvg-name="The Q India (576p)" group-title="Other",The Q India (576p)
 http://103.175.73.12:8080/live/25/25_0.m3u8
 #EXTINF:-1 tvg-name="titanfile" group-title="Other",titanfile
 https://zee5vod.akamaized.net/drm1/titanfile/dash/MOVIES/V2PRIME/4K/ATMOS/SAM_BAHADUR/SAM_BAHADUR_4K_15012024_hi_ce3bf342a1a084e007dbd6555abf5519/manifest.mpd?c3.ri=6901304522390387240?%7CdrmScheme=clearkey&drmLicense=785ab7573f0032dbae2a1ed021657f75:e35650a3facdc46ca5e5cc0d9d03b641
+#EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Godhra" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Godhra
+https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
+#EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Gujarati" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Gujarati
+https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
+#EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Surat" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Surat
+https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8
+#EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Vadodara" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Vadodara
+https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8
+#EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",VBS Ahmedabad" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",VBS Ahmedabad
+https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8
 #EXTINF:-1 tvg-name="DD Vyas" group-title="Other",DD Vyas
 http://playhls.media.nic.in/live/vyas-360p/index.m3u8
 #EXTINF:-1 tvg-name="NTV Malayalam" group-title="Other",NTV Malayalam
 https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8
+#EXTINF:-1 tvg-name="tamil" x-codec="UNKNOWN",Akashvani Kodaikanal" group-title="Other",tamil" x-codec="UNKNOWN",Akashvani Kodaikanal
+https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
+#EXTINF:-1 tvg-name="vividh bharati" x-codec="UNKNOWN",VB Telugu Hyderabad" group-title="Other",vividh bharati" x-codec="UNKNOWN",VB Telugu Hyderabad
+https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8
+#EXTINF:-1 tvg-name="vividh bharati" x-codec="UNKNOWN",Vividh Bharati Telugu Vijayawada" group-title="Other",vividh bharati" x-codec="UNKNOWN",Vividh Bharati Telugu Vijayawada
+https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8
 #EXTINF:-1 tvg-name="RJ Tamil" group-title="Other",RJ Tamil
 https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8
 #EXTINF:-1 tvg-name="Shine Kannada TV" group-title="Other",Shine Kannada TV
 https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8
+#EXTINF:-1 tvg-name="all india radio, india" x-codec="AAC 93 kbps",AIR Malayalam" group-title="Other",all india radio, india" x-codec="AAC 93 kbps",AIR Malayalam
+http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797863084~exp=1797884684~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_f6f53fe4-6a40-40c8-837c-788393aee355_US_9.234.221.233_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_f6f53fe4-6a40-40c8-837c-788393aee355_US_9.234.221.233_yupptv_1_channel_2688_-1~hmac=7b3208c24832be9ca758c3ebf1ad9607f5273b58ee85b856de56052373ad14ae&ads.content_custom_3_param=yuppfastint&ads.ip=9.234.221.233&did=f6f53fe4-6a40-40c8-837c-788393aee355&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
@@ -153,10 +185,30 @@ https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=179
 https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8
 #EXTINF:-1 tvg-name="seq 43572156" group-title="Other",seq 43572156
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:-1 tvg-name="1929 Обломок империи (1929)" group-title="Other",1929 Обломок империи (1929)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/1929_%D0%9E%D0%B1%D0%BB%D0%BE%D0%BC%D0%BE%D0%BA_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="_color).webm",Le Voyage dans la Lune (1902, color) (1902)" group-title="Other",_color).webm",Le Voyage dans la Lune (1902, color) (1902)
+https://upload.wikimedia.org/wikipedia/commons/b/b5/Le_Voyage_dans_la_Lune_%281902%2C_color%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="1.FM - Bombay Beats India Radio" group-title="Other",1.FM - Bombay Beats India Radio
+http://strm112.1.fm/bombaybeats_mobile_mp3
+#EXTINF:-1 tvg-name="Behind the Color Lines (2019)" group-title="Other",Behind the Color Lines (2019)
+https://upload.wikimedia.org/wikipedia/commons/a/a8/Behind_the_Color_Lines.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="C. 1940 Color 8mm Footage of Metro Detroit (1940)" group-title="Other",C. 1940 Color 8mm Footage of Metro Detroit (1940)
+https://upload.wikimedia.org/wikipedia/commons/7/7e/C._1940_Color_8mm_Footage_of_Metro_Detroit.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="Glumov's Diary (1923) (1923)" group-title="Other",Glumov's Diary (1923) (1923)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/Glumov%27s_Diary_%281923%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="Kidnapped (1917) (1917)" group-title="Other",Kidnapped (1917) (1917)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/Kidnapped_%281917%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+#EXTINF:-1 tvg-name="Nomadic Cloud (2018)" group-title="Other",Nomadic Cloud (2018)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/Nomadic_Cloud.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 #EXTINF:-1 tvg-name="Bollywood HD" group-title="Other",Bollywood HD
 http://176.113.48.221:8986/71
+#EXTINF:-1 tvg-name="hindi" x-codec="AAC+ 64 kbps",Radio Mirchi Bay Area" group-title="Other",hindi" x-codec="AAC+ 64 kbps",Radio Mirchi Bay Area
+https://playerservices.streamtheworld.com/api/livestream-redirect/SFO_HIN_PSTAAC.aac
 #EXTINF:-1 tvg-name="Selva Tamil TV" group-title="Other",Selva Tamil TV
 https://stream.sscloud7.in/live/selvatamiltv/index.mpd
+#EXTINF:-1 tvg-name="The Q India" group-title="Other",The Q India
+https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 #EXTINF:-1 tvg-name="Fazal TV SD" group-title="Religious",Fazal TV SD
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein 4 TV Urdu" group-title="Religious",Imam Hussein 4 TV Urdu
@@ -173,3 +225,5 @@ https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://ktismaservers.in:3220/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Desi Plus" group-title="Sports",Desi Plus
 http://cdn2.live247stream.com/desiplus/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="One Goal- African Footballers in India (Abridged version) (2016)" group-title="Sports",One Goal- African Footballers in India (Abridged version) (2016)
+https://upload.wikimedia.org/wikipedia/commons/a/af/One_Goal-_African_Footballers_in_India_%28Abridged_version%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
