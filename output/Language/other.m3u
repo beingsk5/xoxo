@@ -17,12 +17,18 @@ https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 tvg-name="HOLLYWOOD DESI" group-title="Movies",HOLLYWOOD DESI
 https://jmp2.uk/stvp-IN3800010SH
+#EXTINF:-1 tvg-name="Zee Aflam [ ]" group-title="Movies",Zee Aflam [ ]
+https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
 #EXTINF:-1 tvg-name="TOP Cinema HD" group-title="Movies",TOP Cinema HD
 http://45.156.223.203/iptv/N8XCZUBS8ZU8C6DXVU5MW58Z/13004/index.m3u8?token=AlexSmartTV
 #EXTINF:-1 tvg-name="Bollywood HD (1080p)" group-title="Movies",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-name="Bollywood HD Russia" group-title="Movies",Bollywood HD Russia
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:-1 tvg-name="zeeanmolcinema" group-title="Movies",zeeanmolcinema
+https://z5.cply9.workers.dev/live-tv/0-9-zeeanmolcinema.m3u8
+#EXTINF:-1 tvg-name="zeebanglacinema" group-title="Movies",zeebanglacinema
+https://z5.cply9.workers.dev/live-tv/0-9-zeebanglacinema.m3u8
 #EXTINF:-1 tvg-name="C Malayalam TV" group-title="Music",C Malayalam TV
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Saga Music Haryanvi" group-title="Music",Saga Music Haryanvi
@@ -45,6 +51,8 @@ https://upload.wikimedia.org/wikipedia/commons/d/dd/Newsreel_-_News_of_Iran_-_11
 https://mars.streambridge.cloud/onekannadanews/live/playlist.m3u8
 #EXTINF:-1 tvg-name="tv9 Telemaremma (576p)" group-title="News",tv9 Telemaremma (576p)
 https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
+#EXTINF:-1 tvg-name="zeekalinganews" group-title="News",zeekalinganews
+https://z5.cply9.workers.dev/live-tv/0-9-zeekalinganews.m3u8
 #EXTINF:-1 tvg-name="amg00864" group-title="Other",amg00864
 https://amg00864-shemarooenterta-shemabollywood-plex-wyasl.amagi.tv/ts-us-e2-n1/playlist/amg00864-shemarooenterta-shemabollywood-plex/playlist.m3u8
 #EXTINF:-1 tvg-name="BOLLYWOOD 4U" group-title="Other",BOLLYWOOD 4U
@@ -145,6 +153,8 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8
 http://103.175.73.12:8080/live/25/25_0.m3u8
 #EXTINF:-1 tvg-name="titanfile" group-title="Other",titanfile
 https://zee5vod.akamaized.net/drm1/titanfile/dash/MOVIES/V2PRIME/4K/ATMOS/SAM_BAHADUR/SAM_BAHADUR_4K_15012024_hi_ce3bf342a1a084e007dbd6555abf5519/manifest.mpd?c3.ri=6901304522390387240?%7CdrmScheme=clearkey&drmLicense=785ab7573f0032dbae2a1ed021657f75:e35650a3facdc46ca5e5cc0d9d03b641
+#EXTINF:-1 tvg-name="7X Punjabi" group-title="Other",7X Punjabi
+https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Godhra" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Godhra
 https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
 #EXTINF:-1 tvg-name="all india radio, gujarati" x-codec="UNKNOWN",Akashvani Gujarati" group-title="Other",all india radio, gujarati" x-codec="UNKNOWN",Akashvani Gujarati
@@ -172,15 +182,15 @@ https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8
 #EXTINF:-1 tvg-name="all india radio, india" x-codec="AAC 93 kbps",AIR Malayalam" group-title="Other",all india radio, india" x-codec="AAC 93 kbps",AIR Malayalam
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
 #EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
-https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797863084~exp=1797884684~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_f6f53fe4-6a40-40c8-837c-788393aee355_US_9.234.221.233_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_f6f53fe4-6a40-40c8-837c-788393aee355_US_9.234.221.233_yupptv_1_channel_2688_-1~hmac=7b3208c24832be9ca758c3ebf1ad9607f5273b58ee85b856de56052373ad14ae&ads.content_custom_3_param=yuppfastint&ads.ip=9.234.221.233&did=f6f53fe4-6a40-40c8-837c-788393aee355&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
-#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
-https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797865279~exp=1797886879~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_2171571d-8165-428c-a35d-9a24d340157c_US_9.234.221.233_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_2171571d-8165-428c-a35d-9a24d340157c_US_9.234.221.233_yupptv_1_channel_2688_-1~hmac=f1addb46499e98e4e3f22bb91e8aba378e694f570d633399fe723dbc405a4c68&ads.content_custom_3_param=yuppfastint&ads.ip=9.234.221.233&did=2171571d-8165-428c-a35d-9a24d340157c&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
-#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
-https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797866612~exp=1797888212~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_2b380ac9-b8ea-4b17-ad49-8121fd4ded34_US_9.234.221.233_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_2b380ac9-b8ea-4b17-ad49-8121fd4ded34_US_9.234.221.233_yupptv_1_channel_2688_-1~hmac=479f1aa943757a591b45a3cadc0325fecb6099d8b899b5a49ab97164f3cd7e06&ads.content_custom_3_param=yuppfastint&ads.ip=9.234.221.233&did=2b380ac9-b8ea-4b17-ad49-8121fd4ded34&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
-#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
-https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797867884~exp=1797889484~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_e35927f5-6f95-45c4-b8d8-3898120fd114_US_20.106.52.140_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_e35927f5-6f95-45c4-b8d8-3898120fd114_US_20.106.52.140_yupptv_1_channel_2688_-1~hmac=2123ba61e7c107c099d8a4bca3e9a5118e8e43de3cb4c68eebcba11aedff4f1f&ads.content_custom_3_param=yuppfastint&ads.ip=20.106.52.140&did=e35927f5-6f95-45c4-b8d8-3898120fd114&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
-#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
 https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797946426~exp=1797968026~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_45f779f2-33fa-464e-868f-bb19940f8cc5_US_20.80.173.85_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_45f779f2-33fa-464e-868f-bb19940f8cc5_US_20.80.173.85_yupptv_1_channel_2688_-1~hmac=0437604993abb53a705199842aa3ce33e17bfc0de66069466e1865faeaa8cbb0&ads.content_custom_3_param=yuppfastint&ads.ip=20.80.173.85&did=45f779f2-33fa-464e-868f-bb19940f8cc5&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
+#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
+https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797951609~exp=1797973209~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_9ed021b4-bdc7-4172-8def-8190c51c7783_US_20.80.173.85_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_9ed021b4-bdc7-4172-8def-8190c51c7783_US_20.80.173.85_yupptv_1_channel_2688_-1~hmac=b68e56e6a470164debb98a745f5bb42f803d97beb25f4ed24acd89b83239081b&ads.content_custom_3_param=yuppfastint&ads.ip=20.80.173.85&did=9ed021b4-bdc7-4172-8def-8190c51c7783&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
+#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
+https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797953018~exp=1797974618~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_96e4390e-6949-4199-8f0d-a1cbf97eb691_US_3.42.157.144_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_96e4390e-6949-4199-8f0d-a1cbf97eb691_US_3.42.157.144_yupptv_1_channel_2688_-1~hmac=b8b0cee850c5a299b299fb9aea1d528eea04bd5df9e05c4b232092e052b29fc8&ads.content_custom_3_param=yuppfastint&ads.ip=3.42.157.144&did=96e4390e-6949-4199-8f0d-a1cbf97eb691&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
+#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
+https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797954948~exp=1797976548~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_6c26c894-37ae-47c2-83fe-fe5413bb15da_US_3.42.157.144_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_6c26c894-37ae-47c2-83fe-fe5413bb15da_US_3.42.157.144_yupptv_1_channel_2688_-1~hmac=e2b4a13edf0e0a0d04932dee73c01d0bb38a9dbd4f812fd840c920d9c5d717f5&ads.content_custom_3_param=yuppfastint&ads.ip=3.42.157.144&did=6c26c894-37ae-47c2-83fe-fe5413bb15da&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
+#EXTINF:-1 tvg-name="Desi TV" group-title="Other",Desi TV
+https://livegeorouus.akamaized.net/100823/desitv.smil/playlist.m3u8?hdnts=st=1797955497~exp=1797977097~acl=!*/100823/desitv.smil/*!/payload/yupptvott_5_-1_afd944d2-f9c5-4ec6-96a2-f123c3937304_US_3.42.157.144_yupptv_1_channel_2688_-1/*~data=yupptvott_5_-1_afd944d2-f9c5-4ec6-96a2-f123c3937304_US_3.42.157.144_yupptv_1_channel_2688_-1~hmac=54af081e69774037016a4538673c89522e8c4f3288735fb6c2066edfeb021941&ads.content_custom_3_param=yuppfastint&ads.ip=3.42.157.144&did=afd944d2-f9c5-4ec6-96a2-f123c3937304&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=2688&ads.channel_name=DesiTV&ads.language=PUN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="seq 33196998" group-title="Other",seq 33196998
 https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8
 #EXTINF:-1 tvg-name="seq 43572156" group-title="Other",seq 43572156
@@ -205,6 +215,10 @@ https://upload.wikimedia.org/wikipedia/commons/d/dd/Nomadic_Cloud.webm?utm_sourc
 http://176.113.48.221:8986/71
 #EXTINF:-1 tvg-name="hindi" x-codec="AAC+ 64 kbps",Radio Mirchi Bay Area" group-title="Other",hindi" x-codec="AAC+ 64 kbps",Radio Mirchi Bay Area
 https://playerservices.streamtheworld.com/api/livestream-redirect/SFO_HIN_PSTAAC.aac
+#EXTINF:-1 tvg-name="zeeaction" group-title="Other",zeeaction
+https://z5.cply9.workers.dev/live-tv/0-9-zeeaction.m3u8
+#EXTINF:-1 tvg-name="zeepunjabharyanahima" group-title="Other",zeepunjabharyanahima
+https://z5.cply9.workers.dev/live-tv/0-9-zeepunjabharyanahima.m3u8
 #EXTINF:-1 tvg-name="Selva Tamil TV" group-title="Other",Selva Tamil TV
 https://stream.sscloud7.in/live/selvatamiltv/index.mpd
 #EXTINF:-1 tvg-name="The Q India" group-title="Other",The Q India
