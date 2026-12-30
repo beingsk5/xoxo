@@ -89,6 +89,8 @@ https://mumt04.tangotv.in/m18aqlK4RAJNEWSTELUGU/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
 #EXTINF:-1 tvg-name="Raj News Telugu KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143709_ld_h9_ab.png?lock=720x540" group-title="News",Raj News Telugu KBCT
 https://cdn.pishow.tv/ott/live/279/master.m3u8
+#EXTINF:-1 tvg-name="polimer" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20News.png" group-title="News",polimer
+https://d1taaads3ztvmu.cloudfront.net/120723/smil:polimertv.smil/chunklist_b696000.m3u8
 #EXTINF:-1 tvg-name="Kalaignar Seithigal (576p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Seithigal-transparent.png" group-title="News",Kalaignar Seithigal (576p)
 https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="News18 Punjab/Haryana/Himachal" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/News18PunjabHaryana_Transparent_2db63f4f-2442-45d8-9a4d-c83cf34188c7.png" group-title="News",News18 Punjab/Haryana/Himachal
@@ -107,12 +109,16 @@ https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
 https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="News Tamil 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" group-title="News",News Tamil 24x7
 https://cdn.pishow.tv/ott/live/1433/master.m3u8
-#EXTINF:-1 tvg-name="Polimer News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20News.png" group-title="News",Polimer News
-https://d1rc86nwwc9fag.cloudfront.net/110322/polimernews/110322/polimernews_1800/chunks.m3u8
+#EXTINF:-1 tvg-name="polimer news" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20News.png" group-title="News",polimer news
+https://d1rc86nwwc9fag.cloudfront.net/110322/polimernews/110322/polimernews_600/chunks.m3u8
 #EXTINF:-1 tvg-name="shalini tv" tvg-logo="https://i.imgur.com/fDdG6Y2.png" group-title="Other",shalini tv
 https://ipcloud.live/shalinitv/shalinitv/index.m3u8?origin=github.com/amazeyourself
 #EXTINF:-1 tvg-name="mnadu" group-title="Other",mnadu
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
+#EXTINF:-1 tvg-name="puthu yugam" group-title="Other",puthu yugam
+https://d1rc86nwwc9fag.cloudfront.net/260723/puthuyugam_1800/chunks.m3u8
+#EXTINF:-1 tvg-name="puthu yugam" group-title="Other",puthu yugam
+https://d1rc86nwwc9fag.cloudfront.net/260723/puthuyugam_600/chunks.m3u8
 #EXTINF:-1 tvg-name="India Life TV" tvg-logo="https://i.ibb.co/v1C0bdR/logo-1.png" group-title="Religious",India Life TV
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f0ca0e52-f93c-4e53-b4a2-8880dc8f73f9/playlist.m3u8?hdnts=st=1798119088~exp=1798140688~acl=!*/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f0ca0e52-f93c-4e53-b4a2-8880dc8f73f9/*!/payload/yupptvott_5_-1_27ab2c6a-551a-4cf7-8354-9758256de6e7_US_172.212.175.180_yupptv_1_channel_7322_-1/*~data=yupptvott_5_-1_27ab2c6a-551a-4cf7-8354-9758256de6e7_US_172.212.175.180_yupptv_1_channel_7322_-1~hmac=4f99fd4fabc62853c320cece9fbe20b89c4a3afa772b065aaf8149aa1aeab88e&ads.content_custom_3_param=yuppfastint&ads.ip=172.212.175.180&did=27ab2c6a-551a-4cf7-8354-9758256de6e7&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=ENTERTAINMENT&ads.content_custom_1_param=FAST&ads.channel=7322&ads.channel_name=IndiaLifeTV&ads.language=HIN&content_custom_2_param=fusion-web&ads.user=2&ads.ua=Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:128.0)Gecko/20100101Firefox/128.0
 #EXTINF:-1 tvg-name="India Life TV" tvg-logo="https://i.ibb.co/v1C0bdR/logo-1.png" group-title="Religious",India Life TV
